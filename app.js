@@ -9,7 +9,7 @@
      ======================================================================== */
   const I18N = {
     ru: {
-      pageTitle: "Magic Taskbar Village — Уютная пиксельная деревня на панели задач Windows",
+      pageTitle: "Magic Taskbar Village | Пиксельная деревня на панели задач Windows",
       skipToContent: "Перейти к содержимому",
       navLabel: "Основная навигация",
       navTrailers: "Трейлеры",
@@ -20,11 +20,11 @@
       langSwitchLabel: "Выбор языка",
       snowPause: "Пауза снега",
       snowPlay: "Включить снег",
-      heroEyebrow: "★ Уютная зимняя игрушка для Windows 10 / 11",
+      heroEyebrow: "Зимняя игрушка для Windows 10 и 11",
       heroSubtitle:
-        "Небольшая живая пиксельная деревня прямо на панели задач и открытых окнах Windows. Пока ты работаешь, падает снег, мужик расчищает сугробы, а иногда заглядывают неожиданные гости.",
+        "Небольшая пиксельная деревня, которая живёт на панели задач и открытых окнах Windows. Пока ты работаешь, падает снег, мужик выходит чистить сугробы, а иногда заглядывают случайные гости.",
       pillFree: "Бесплатно",
-      pillPortable: "Один .exe · без установки",
+      pillPortable: "Один .exe, без установки",
       pillEvents: "Секретные события и Альбом",
       pillOffline: "Работает оффлайн",
       downloadBtn: "Скачать для Windows",
@@ -32,104 +32,104 @@
       openTg: "Telegram-канал",
       smartScreenHintLink: "Если Windows показал SmartScreen?",
       coverAlt:
-        "Magic Taskbar Village — пиксельный деревенский домик, ёлка, снеговик, кот и мужик с лопатой на заснеженной панели задач Windows",
+        "Magic Taskbar Village: пиксельный домик, ёлка, снеговик, кот и мужик с лопатой на заснеженной панели задач Windows",
       demoAria: "Интерактивная мини-сцена деревни на панели задач",
-      demoHint: "Потяни мужика, кликни 2 раза (снеговик!) или нажми на НЛО ↓",
+      demoHint: "Потяни мужика, кликни по нему 2 раза для снеговика или нажми на НЛО",
       actorUfo: "НЛО",
       actorHouse: "Домик",
       actorCat: "Кот",
-      actorMan: "Деревенский мужик с лопатой — можно перетаскивать и дважды кликнуть для снеговика",
+      actorMan: "Деревенский мужик с лопатой, которого можно перетаскивать или дважды кликнуть для снеговика",
       actorDog: "Собака",
       trailersTitle: "Посмотри, как это работает",
       trailersLead:
-        "Короткие ролики сняты прямо в приложении — воспроизводятся напрямую на сайте без VPN и YouTube.",
-      trailer1Tag: "Трейлер #1 · 22 сек",
-      trailer1Title: "Обзор деревни и событий",
+        "Короткие ролики записаны прямо из приложения. Они открываются на этой странице, так что YouTube и VPN не нужны.",
+      trailer1Tag: "Трейлер 1 · 22 сек",
+      trailer1Title: "Деревня и события",
       trailer1Desc:
-        "Небольшой взгляд на снег на окнах, уютный домик и нескольких гостей, которые иногда заглядывают в деревню.",
-      trailer2Tag: "Трейлер #2 · 14 сек",
-      trailer2Title: "Уборка на крыше окна и парашют",
+        "Снег на окнах, домик и пара гостей, которые иногда заглядывают в деревню.",
+      trailer2Tag: "Трейлер 2 · 14 сек",
+      trailer2Title: "Уборка на крыше окна",
       trailer2Desc:
-        "Что произойдёт, если свернуть окно прямо в тот момент, когда мужик чистит на нём снег?",
+        "Что случится, если свернуть окно прямо в тот момент, когда мужик чистит на нём снег?",
       featuresTitle: "Что живёт на твоей панели задач",
       featuresLead:
-        "Тихая зимняя сценка поверх Windows — обычные клики проходят насквозь, а вокруг деревни спрятано немало забавных мелочей.",
+        "Деревня рисуется поверх Windows, но пропускает обычные клики насквозь. Вокруг спрятано немало забавных мелочей.",
       feat1Title: "Снег на окнах и панели задач",
       feat1Desc:
-        "Снежинки ложатся на панель задач и открытые окна. Потряси окно — сугроб разлетится в стороны, а если свернуть его под мужиком — он раскроет парашют.",
+        "Снег ложится на панель задач и открытые окна. Потряси окно, чтобы стряхнуть сугроб с крыши, или сверни его под мужиком и посмотри, как он раскроет парашют.",
       feat2Title: "Случайные события и Альбом",
       feat2Desc:
-        "Пингвины, НЛО и ещё много секретных событий появляются в неожиданные моменты. Все встречи собираются в Альбоме — без спойлеров, интереснее увидеть самому.",
-      feat3Title: "Уютные питомцы",
+        "Время от времени заглядывают пингвины, НЛО и другие странные гости. Всё увиденное сохраняется в Альбоме событий, а подробности лучше оставить сюрпризом.",
+      feat3Title: "Обитатели домика",
       feat3Desc:
-        "Некоторые редкие гости со временем могут поселиться в домике, выходить погулять и по-своему реагировать на всё происходящее вокруг.",
-      feat4Title: "Живой домик и хозяин",
+        "Некоторые редкие гости со временем поселяются в домике, сами выходят погулять и реагируют на то, что происходит вокруг.",
+      feat4Title: "Домик и хозяин",
       feat4Desc:
-        "Мужик выходит чистить снег, греется с чаем, лепит снеговиков и комментирует происходящее в пиксельных облачках реплик.",
-      feat5Title: "Ретро-звуки и автопауза",
+        "Мужик выходит чистить сугробы, пьёт чай у крыльца, лепит снеговиков и иногда ворчит в пиксельных облачках реплик.",
+      feat5Title: "Звуки и пауза в играх",
       feat5Desc:
-        "Лёгкие 8-битные звуки, настройка снега и автоматическая пауза в полноэкранных играх и фильмах — всё собрано в аккуратной иконке в трее.",
+        "Простые 8-битные звуки, настройка снега и автоматическая пауза в полноэкранных играх и видео. Всё управляется из меню в трее.",
       feat6Title: "Портативно и оффлайн",
       feat6Desc:
-        "Распакуй MagicTaskbarVillage.exe и запускай — без установщика, без регистрации и без интернета. Внутри есть русский и английский языки.",
+        "Распакуй MagicTaskbarVillage.exe и запускай. Установщик и аккаунт не нужны, работает оффлайн, внутри есть русский и английский языки.",
       controlsTitle: "Основное управление",
       controlsLead:
-        "С деревней можно играть прямо поверх рабочего стола — плюс внутри спрятано ещё несколько пасхалок.",
-      ctrl1Badge: "ЛКМ + тяни мужика",
+        "С деревней можно играть прямо на рабочем столе, а заодно найти пару скрытых мелочей.",
+      ctrl1Badge: "Тяни мужика",
       ctrl1Title: "Перетаскивай мужика",
       ctrl1Desc:
-        "Схвати мужика мышкой и пересади на крышу любого открытого окна или отпусти с высоты.",
+        "Зажми ЛКМ на мужике и пересади его на крышу любого окна или отпусти с высоты.",
       ctrl2Badge: "2× ЛКМ по мужику",
-      ctrl2Title: "Слепить снеговика",
+      ctrl2Title: "Слепи снеговика",
       ctrl2Desc:
-        "Дважды кликни по мужику, и он тут же скатает нового пиксельного снеговика прямо на панели задач.",
+        "Дважды кликни по мужику, и он скатает пиксельного снеговика на панели задач.",
       ctrl3Badge: "ЛКМ / ПКМ по домику",
-      ctrl3Title: "Взаимодействие с домиком",
+      ctrl3Title: "Постучи в домик",
       ctrl3Desc:
-        "ЛКМ — постучать в дверь, а по ПКМ по домику можно общаться с открытыми обитателями.",
+        "Левый клик стучит в дверь. Правый клик по домику открывает действия с его обитателями.",
       ctrl4Badge: "Потрясти / свернуть окно",
       ctrl4Title: "Играй со снегом и окнами",
       ctrl4Desc:
-        "Потряси окно, чтобы стряхнуть сугробы с его крыши, или сверни его, когда наверху стоит мужик.",
+        "Потряси окно, чтобы сбить снег с его крыши, или сверни его, когда наверху стоит мужик.",
       ctrl5Badge: "Кликай по гостям",
-      ctrl5Title: "Находи маленькие реакции",
+      ctrl5Title: "Проверяй реакции",
       ctrl5Desc:
-        "Попробуй кликать или перетаскивать питомцев и некоторых гостей — многие штуки в деревне реагируют на курсор.",
+        "Питомцы и некоторые гости реагируют, если по ним кликнуть или попробовать перетащить.",
       ctrl6Badge: "ПКМ по иконке в трее",
       ctrl6Title: "Альбом и настройки",
       ctrl6Desc:
-        "Нажми правой кнопкой по иконке рядом с часами — там Альбом событий, язык, звук, настройки снега и автозапуск.",
-      aboutTitle: "Пара слов о том, как это появилось",
+        "Нажми правой кнопкой по иконке рядом с часами, чтобы открыть Альбом событий, сменить язык, звук, снег или автозапуск.",
+      aboutTitle: "О проекте",
       aboutBody:
-        "Это приложение было сделано вайбкодингом с помощью Antigravity для личного пользования, без каких-то серьёзных намерений. Но друзьям и знакомым понравилось, и по их просьбе я выложил его в общий доступ.",
-      faqTitle: "Установка и частые вопросы",
-      faqLead: "Просто распакуй архив и запусти MagicTaskbarVillage.exe.",
-      faq1Q: "Windows показал синее окно SmartScreen — это безопасно?",
+        "Я сделал это приложение вайбкодингом с помощью Antigravity просто для себя, без планов куда-то его выкладывать. Друзья и знакомые увидели его у меня на экране и попросили поделиться, поэтому я выложил его в общий доступ.",
+      faqTitle: "Установка и FAQ",
+      faqLead: "Распакуй архив и запусти MagicTaskbarVillage.exe.",
+      faq1Q: "Windows SmartScreen показал предупреждение. Это безопасно?",
       faq1A1:
-        "Да. Windows по умолчанию показывает это предупреждение для любых новых независимых программ без платной цифровой подписи.",
+        "Да. Windows показывает такое окно при первом запуске любых новых программ без платной цифровой подписи.",
       faq1A2:
-        "Чтобы запустить приложение, нажмите «Подробнее» (More info) → «Выполнить в любом случае» (Run anyway). Программа работает локально, не требует интернета и ничего не устанавливает в систему.",
+        "Нажмите «Подробнее», затем «Выполнить в любом случае». Приложение работает локально, не выходит в интернет и ничего не устанавливает в систему.",
       faq2Q: "Будет ли мешать работе или играм?",
       faq2A:
-        "Обычные клики мыши проходят сквозь оверлей на рабочий стол, а при запуске полноэкранных игр и видео приложение автоматически ставится на паузу.",
+        "Обычные клики проходят сквозь оверлей на рабочий стол, а в полноэкранных играх и видео приложение ставится на паузу.",
       faq3Q: "Где открыть Альбом событий и настройки?",
       faq3A:
-        "Нажмите правой кнопкой мыши по иконке деревни в трее Windows (рядом с часами) — там собраны Альбом событий, язык (RU/EN), звук, настройки снега и автозапуск.",
+        "Нажмите правой кнопкой мыши по иконке деревни в трее рядом с часами. Там открываются Альбом событий, смена языка (RU/EN), звук, настройки снега и автозапуск.",
       faq4Q: "Что нужно для запуска?",
       faq4A:
-        "Windows 10 или Windows 11 (64-bit). Всё уже упаковано в один портативный файл, ничего дополнительно скачивать и устанавливать не нужно.",
-      communityTitle: "Следи за обновлениями и новыми событиями",
+        "64-битная Windows 10 или Windows 11. Всё упаковано в один портативный файл, доустанавливать ничего не нужно.",
+      communityTitle: "Обновления и новые события",
       communityLead:
-        "Выкладываем короткие ролики, делимся новыми пиксельными событиями и собираем идеи от игроков.",
+        "Здесь будут короткие ролики, обновления и сбор идей для новых событий.",
       footerIssues: "Сообщить о баге / предложить идею",
       closeDialog: "Закрыть",
       dialogOk: "Понятно",
       smartScreenTitle: "Как обойти предупреждение Windows SmartScreen",
       smartScreenHtml:
-        "<p>Поскольку это независимый хобби-проект без платной цифровой подписи, Windows может показать предупреждение при первом запуске:</p><ol><li>Распакуйте <code>MagicTaskbarVillage_Public_Portable.zip</code> в любую папку.</li><li>Запустите <code>MagicTaskbarVillage.exe</code>.</li><li>Нажмите <strong>«Подробнее»</strong> (More info), затем <strong>«Выполнить в любом случае»</strong> (Run anyway).</li></ol><p>Приложение работает локально и не требует подключения к сети.</p>",
-      noReleaseTitle: "Ссылка на скачивание ещё подключается",
+        "<p>Поскольку это личный проект без платной цифровой подписи, Windows, скорее всего, покажет предупреждение при первом запуске:</p><ol><li>Распакуйте <code>MagicTaskbarVillage_Public_Portable.zip</code> в любую папку.</li><li>Запустите <code>MagicTaskbarVillage.exe</code>.</li><li>Нажмите <strong>«Подробнее»</strong> (More info), затем <strong>«Выполнить в любом случае»</strong> (Run anyway).</li></ol><p>Приложение работает локально и не требует интернета.</p>",
+      noReleaseTitle: "Ссылка на скачивание ещё не подключена",
       noReleaseHtml:
-        "<p>Этот локальный предпросмотр сайта готов к публикации. Как только в <code>config.js</code> будет указан GitHub-репозиторий, кнопка начнёт скачивать <code>MagicTaskbarVillage_Public_Portable.zip</code> напрямую из GitHub Releases.</p>",
+        "<p>Когда в <code>config.js</code> указан GitHub-репозиторий, эта кнопка скачивает <code>MagicTaskbarVillage_Public_Portable.zip</code> из GitHub Releases.</p>",
       versionMeta: (ver, size, dl) =>
         dl != null
           ? `${ver} · Windows x64 · ~${size} МБ · ${dl.toLocaleString("ru-RU")} скачиваний`
@@ -137,19 +137,19 @@
       quotesMan: [
         "Опять всё замело…",
         "Только почистил, и снова сугроб!",
-        "Свернёшь окно — полечу с парашютом!",
+        "Свернёшь окно, и я полечу на парашюте!",
         "Чайку бы горячего…",
         "Эй, там НЛО над браузером!"
       ],
-      quoteDrag: "Эй-эй, аккуратнее! Не урони!",
-      quoteSnowman: "Готово! Держи снеговика ☃",
-      quotesHouse: ["В домике тепло ☕", "ПКМ по домику в игре — сюрприз!"],
+      quoteDrag: "Эй, аккуратнее, не урони!",
+      quoteSnowman: "Готово, держи снеговика ☃",
+      quotesHouse: ["В домике тепло ☕", "Попробуй ПКМ по домику в игре"],
       quotesCat: ["Мур-р…", "Где там пингвины?"],
       quotesDog: ["Гав! 🐾", "Пошли в снег!"],
       quotesUfo: ["Бззз-бип… 🛸", "Сканируем сугробы…"]
     },
     en: {
-      pageTitle: "Magic Taskbar Village — Cozy Pixel Village on Your Windows Taskbar",
+      pageTitle: "Magic Taskbar Village | Pixel winter village for Windows",
       skipToContent: "Skip to content",
       navLabel: "Main navigation",
       navTrailers: "Trailers",
@@ -160,116 +160,116 @@
       langSwitchLabel: "Language selector",
       snowPause: "Pause Snow",
       snowPlay: "Play Snow",
-      heroEyebrow: "★ Cozy Desktop Toy for Windows 10 / 11",
+      heroEyebrow: "Desktop toy for Windows 10 and 11",
       heroSubtitle:
-        "A small living pixel village sitting right on your Windows taskbar and open windows. Snow gathers while you work, a villager shovels drifts away, and unexpected winter guests drop by from time to time.",
+        "A small pixel village that sits on your Windows taskbar and open windows. Snow piles up while you work, a villager comes out to shovel it, and random winter visitors show up now and then.",
       pillFree: "Free",
-      pillPortable: "Single .exe · No Install",
-      pillEvents: "Secret Events & Album",
-      pillOffline: "Works Offline",
+      pillPortable: "Single .exe, no installer",
+      pillEvents: "Secret events and Album",
+      pillOffline: "Works offline",
       downloadBtn: "Download for Windows",
       openItch: "Open on itch.io",
       openTg: "Telegram Channel",
       smartScreenHintLink: "Saw a Windows SmartScreen prompt?",
       coverAlt:
-        "Magic Taskbar Village — pixel log cabin, pine tree, snowman, cat, and snow-shoveling villager on a snowy Windows taskbar",
+        "Magic Taskbar Village: pixel log cabin, pine tree, snowman, cat, and villager with a shovel on a snowy Windows taskbar",
       demoAria: "Interactive mini village preview on a Windows taskbar",
-      demoHint: "Drag the villager, double-click for a snowman, or tap the UFO ↓",
+      demoHint: "Drag the villager, double-click him for a snowman, or click the UFO",
       actorUfo: "UFO",
       actorHouse: "Log Cabin",
       actorCat: "Cat",
-      actorMan: "Villager with shovel — drag him around or double-click to build a snowman",
+      actorMan: "Villager with shovel, draggable and double-clickable for a snowman",
       actorDog: "Dog",
       trailersTitle: "See how it works",
       trailersLead:
-        "Short clips captured directly in-engine — played natively right here with zero third-party embeds.",
-      trailer1Tag: "Trailer #1 · 22 sec",
-      trailer1Title: "Village & Events Preview",
+        "Short clips recorded directly from the app. They play right on this page, so you do not need YouTube or a VPN.",
+      trailer1Tag: "Trailer 1 · 22 sec",
+      trailer1Title: "Village and events",
       trailer1Desc:
-        "A quick peek at snow on open windows, the cozy cabin, and a few of the guests that drop by.",
-      trailer2Tag: "Trailer #2 · 14 sec",
-      trailer2Title: "Rooftop Shoveling & Parachute",
+        "Snow on open windows, the cabin, and a couple of guests that wander in.",
+      trailer2Tag: "Trailer 2 · 14 sec",
+      trailer2Title: "Shoveling on a window",
       trailer2Desc:
-        "What happens if you minimize a window while the villager is busy clearing snow on top of it?",
+        "What happens if you minimize a window while the villager is still clearing snow on top of it?",
       featuresTitle: "What lives on your taskbar",
       featuresLead:
-        "A quiet little winter scene floating over Windows — click-through where it matters, with fun details hidden around the village.",
-      feat1Title: "Snow on Windows & Taskbar",
+        "The village floats over Windows and lets regular clicks pass right through, with a bunch of little details to stumble across.",
+      feat1Title: "Snow on windows and taskbar",
       feat1Desc:
-        "Snow settles on your taskbar and open windows. Shake a window to toss snowdrifts flying, or minimize it under the villager to see him pop a parachute.",
-      feat2Title: "Surprise Events & Event Album",
+        "Snow settles on your taskbar and open windows. Shake a window to toss snow off its roof, or minimize it under the villager to see him pop a parachute.",
+      feat2Title: "Random events and Album",
       feat2Desc:
-        "Penguins, a UFO, and plenty of secret visitors show up when you least expect it. Every encounter unlocks a collectible card in your Event Album — no spoilers here.",
-      feat3Title: "Cozy Companions",
+        "Penguins, a UFO, and other weird visitors show up at random. Anything you run into unlocks a card in the Event Album, and I would rather leave the rest as surprises.",
+      feat3Title: "Cabin companions",
       feat3Desc:
-        "Some rare guests can eventually settle into the cabin, wander outside on their own, and react in fun ways to what happens around the village.",
-      feat4Title: "Living Cabin & Villager",
+        "Some rare guests can eventually move into the cabin, step outside on their own, and react to what is going on around them.",
+      feat4Title: "Cabin and villager",
       feat4Desc:
-        "The villager steps out to clear snow, warms up with tea, rolls snowmen, and drops little remarks in pixel speech bubbles.",
-      feat5Title: "Retro Sounds & Smart Pause",
+        "The villager heads out to clear drifts, drinks tea by the door, builds snowmen, and occasionally grumbles in pixel speech bubbles.",
+      feat5Title: "Sounds and fullscreen pause",
       feat5Desc:
-        "Light 8-bit sound effects, adjustable snowfall, and automatic pause in fullscreen games or videos — all tucked neatly into the system tray.",
-      feat6Title: "Portable & Offline",
+        "Simple 8-bit sounds, adjustable snowfall, and automatic pause during fullscreen games or videos. Everything lives in the system tray menu.",
+      feat6Title: "Portable and offline",
       feat6Desc:
-        "Unzip MagicTaskbarVillage.exe and run — no installer, no account, works offline. Built-in English and Russian languages.",
-      controlsTitle: "Basic Controls",
+        "Unzip MagicTaskbarVillage.exe and run it. There is no installer, no account, and it works offline with English and Russian built in.",
+      controlsTitle: "Basic controls",
       controlsLead:
-        "You can play around with the village right on your desktop — and find a few extra secrets along the way.",
-      ctrl1Badge: "Drag Villager",
-      ctrl1Title: "Pick Up & Move Him",
+        "You can mess around with the village right on your desktop, and there are a few extra things to find on your own.",
+      ctrl1Badge: "Drag villager",
+      ctrl1Title: "Pick him up and move him",
       ctrl1Desc:
-        "Hold left-click on the villager and drop him onto any open window rooftop, or let go from up high.",
-      ctrl2Badge: "2× Click Villager",
-      ctrl2Title: "Build a Snowman",
+        "Hold left-click on the villager and drop him onto any open window roof, or let go from up high.",
+      ctrl2Badge: "2× click villager",
+      ctrl2Title: "Build a snowman",
       ctrl2Desc:
-        "Double-click the villager and he will roll up a new pixel snowman right on your taskbar.",
-      ctrl3Badge: "Click / Right-Click Cabin",
-      ctrl3Title: "Interact with the Cabin",
+        "Double-click the villager and he will build a pixel snowman on your taskbar.",
+      ctrl3Badge: "Click / right-click cabin",
+      ctrl3Title: "Knock on the cabin",
       ctrl3Desc:
-        "Knock on the door with a left-click, or right-click the cabin to interact with unlocked companions.",
-      ctrl4Badge: "Shake / Minimize Window",
-      ctrl4Title: "Play with Snow & Windows",
+        "Left-click the cabin to knock on the door. Right-click it to interact with unlocked companions.",
+      ctrl4Badge: "Shake / minimize window",
+      ctrl4Title: "Play with snow and windows",
       ctrl4Desc:
-        "Shake any window to scatter the snow off its roof, or minimize it while the villager is standing on top.",
-      ctrl5Badge: "Click Guests & Pets",
-      ctrl5Title: "Discover Little Reactions",
+        "Shake any window to knock snow off its roof, or minimize it while the villager is standing on top.",
+      ctrl5Badge: "Click guests and pets",
+      ctrl5Title: "Try clicking around",
       ctrl5Desc:
-        "Try clicking or dragging companions and some special guests — plenty of things in the village react back.",
-      ctrl6Badge: "Right-Click Tray Icon",
-      ctrl6Title: "Album & Settings",
+        "Companions and some of the visiting events react when you click or drag them.",
+      ctrl6Badge: "Right-click tray icon",
+      ctrl6Title: "Album and settings",
       ctrl6Desc:
-        "Right-click the village icon near your Windows clock for the Event Album, language, sound, snow settings, and autostart.",
-      aboutTitle: "A quick note on how this was made",
+        "Right-click the icon near your Windows clock for the Event Album, language, sound, snowfall settings, and autostart.",
+      aboutTitle: "About this project",
       aboutBody:
-        "This app was vibe-coded together with Antigravity purely for personal use, without any serious ambitions behind it. Friends and people who saw it on my screen liked it and asked me to share it — so I decided to put it out in public for anyone to enjoy.",
-      faqTitle: "Install & FAQ",
-      faqLead: "Just unzip the archive and run MagicTaskbarVillage.exe.",
-      faq1Q: "Windows SmartScreen showed a blue warning — is it safe?",
+        "I made this app through vibe-coding with Antigravity just for myself, with no real plans to release it. Friends and people around me saw it on my screen and asked for a copy, so I put it online for anyone who wants it.",
+      faqTitle: "Install and FAQ",
+      faqLead: "Unzip the archive and run MagicTaskbarVillage.exe.",
+      faq1Q: "Windows SmartScreen showed a warning. Is it safe?",
       faq1A1:
-        "Yes. Windows shows this warning by default for new independent apps that don't have a paid digital signature.",
+        "Yes. Windows shows that warning on any new independent app that does not have a paid digital signature.",
       faq1A2:
-        "To launch it, click \"More info\" → \"Run anyway\". The app runs locally, doesn't need internet access, and installs nothing into Windows.",
+        "Click \"More info\", then \"Run anyway\". The app runs locally, does not connect to the internet, and installs nothing into Windows.",
       faq2Q: "Will it get in the way of work or games?",
       faq2A:
-        "The overlay passes regular mouse clicks straight through to your desktop, and automatically pauses when you open fullscreen games or videos.",
+        "Regular mouse clicks pass straight through to your desktop, and the app pauses when you open fullscreen games or videos.",
       faq3Q: "Where are the Event Album and settings?",
       faq3A:
-        "Right-click the village icon in your Windows system tray (near the clock) to open the Event Album, toggle sound or language (EN/RU), adjust snowfall, or enable autostart.",
+        "Right-click the village icon in your Windows system tray near the clock to open the Event Album, switch language (EN/RU), change sound or snowfall settings, or turn on autostart.",
       faq4Q: "What do I need to run it?",
       faq4A:
-        "Windows 10 or Windows 11 (64-bit). Everything is bundled inside a single portable file, so no extra downloads or installers are needed.",
-      communityTitle: "Follow development & upcoming events",
+        "64-bit Windows 10 or Windows 11. Everything is packed into a single portable file, so you do not need to install anything else.",
+      communityTitle: "Updates and upcoming events",
       communityLead:
-        "Short dev clips, new pixel-art events, and community ideas — pick your favorite platform.",
+        "Short clips, updates, and a place to share ideas for new events.",
       footerIssues: "Report a bug / Suggest an event",
       closeDialog: "Close",
       dialogOk: "Got it",
       smartScreenTitle: "How to pass Windows SmartScreen",
       smartScreenHtml:
-        "<p>Because this is an independent hobby project without a paid digital signature, Windows may show a prompt on first launch:</p><ol><li>Unzip <code>MagicTaskbarVillage_Public_Portable.zip</code> to any folder.</li><li>Run <code>MagicTaskbarVillage.exe</code>.</li><li>Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li></ol><p>The app runs locally and doesn't need an internet connection.</p>",
-      noReleaseTitle: "Download link coming right up",
+        "<p>Because this is a personal project without a paid digital signature, Windows will probably warn you on the first run:</p><ol><li>Unzip <code>MagicTaskbarVillage_Public_Portable.zip</code> to any folder.</li><li>Run <code>MagicTaskbarVillage.exe</code>.</li><li>Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li></ol><p>The app runs locally and does not need an internet connection.</p>",
+      noReleaseTitle: "Download link not configured yet",
       noReleaseHtml:
-        "<p>This local preview is ready to publish. Once <code>githubRepo</code> is configured in <code>config.js</code>, this button will download <code>MagicTaskbarVillage_Public_Portable.zip</code> directly from GitHub Releases.</p>",
+        "<p>Once <code>githubRepo</code> is set in <code>config.js</code>, this button downloads <code>MagicTaskbarVillage_Public_Portable.zip</code> from GitHub Releases.</p>",
       versionMeta: (ver, size, dl) =>
         dl != null
           ? `${ver} · Windows x64 · ~${size} MB · ${dl.toLocaleString("en-US")} downloads`
@@ -277,13 +277,13 @@
       quotesMan: [
         "Snowed in again…",
         "Just shoveled that drift!",
-        "Minimize a window & watch me parachute!",
+        "Minimize a window and watch me parachute!",
         "Time for hot tea…",
-        "Hey! There's a UFO above your browser!"
+        "Hey, there is a UFO above your browser!"
       ],
-      quoteDrag: "Whoa! Easy there, don't drop me!",
-      quoteSnowman: "Done! Fresh snowman for you ☃",
-      quotesHouse: ["Cozy inside ☕", "Right-click the cabin in-app for a surprise!"],
+      quoteDrag: "Whoa, easy there, don't drop me!",
+      quoteSnowman: "Done, fresh snowman for you ☃",
+      quotesHouse: ["Warm inside ☕", "Try right-clicking the cabin in-app"],
       quotesCat: ["Purr…", "Spotted any penguins?"],
       quotesDog: ["Woof! 🐾", "Snow zoomies!"],
       quotesUfo: ["Bzzzt-beep… 🛸", "Scanning snowdrifts…"]
