@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Magic Taskbar Village — Уютная пиксельная деревня на панели задач Windows</title>
-  <meta name="description" content="Бесплатная живая пиксельная деревня прямо на панели задач Windows: падающий снег на окнах, деревенский мужик с лопатой, пингвины, НЛО, кот и собака, 15+ редких событий.">
+  <title>Magic Taskbar Village — Cozy Living Pixel Village on Your Windows Taskbar</title>
+  <meta name="description" content="Free cozy Windows desktop companion with falling snow on open windows, a snow-shoveling villager, pets, UFOs, and 15+ surprise events.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Magic Taskbar Village — Living Pixel Village on Your Windows Taskbar">
   <meta property="og:description" content="Free cozy Windows desktop companion with falling snow on open windows, a snow-shoveling villager, pets, UFOs, and 15+ surprise events.">
@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main" data-i18n="skipToContent">Перейти к содержимому</a>
+  <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to content</a>
 
   <canvas id="snow-canvas" aria-hidden="true"></canvas>
 
@@ -28,25 +28,25 @@
           <span>Magic Taskbar Village</span>
         </a>
 
-        <nav aria-label="Основная навигация" data-i18n-aria="navLabel">
+        <nav aria-label="Main navigation" data-i18n-aria="navLabel">
           <ul class="nav-links">
-            <li><a href="#trailers" data-i18n="navTrailers">Трейлеры</a></li>
-            <li><a href="#features" data-i18n="navFeatures">Возможности</a></li>
-            <li><a href="#controls" data-i18n="navControls">Управление</a></li>
-            <li><a href="#faq" data-i18n="navFaq">Установка и FAQ</a></li>
-            <li id="nav-community-item" hidden><a href="#community" data-i18n="navCommunity">Соцсети</a></li>
+            <li><a href="#trailers" data-i18n="navTrailers">Trailers</a></li>
+            <li><a href="#features" data-i18n="navFeatures">Features</a></li>
+            <li><a href="#controls" data-i18n="navControls">Controls</a></li>
+            <li><a href="#faq" data-i18n="navFaq">Install &amp; FAQ</a></li>
+            <li id="nav-community-item" hidden><a href="#community" data-i18n="navCommunity">Community</a></li>
           </ul>
         </nav>
 
         <div class="header-controls">
           <button type="button" id="snow-toggle" class="control-btn">
             <span aria-hidden="true">❄</span>
-            <span id="snow-toggle-label" data-i18n="snowPause">Пауза снега</span>
+            <span id="snow-toggle-label" data-i18n="snowPause">Pause Snow</span>
           </button>
 
-          <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langSwitchLabel">
-            <button type="button" class="lang-btn" data-lang="ru" aria-pressed="true">RU</button>
-            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <div class="lang-switch" role="group" aria-label="Language selector" data-i18n-aria="langSwitchLabel">
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
           </div>
         </div>
       </div>
@@ -58,42 +58,42 @@
         <div class="container">
           <div class="hero-grid">
             <div class="hero-copy">
-              <span class="eyebrow" data-i18n="heroEyebrow">★ Бесплатный компаньон для Windows 10 / 11</span>
+              <span class="eyebrow" data-i18n="heroEyebrow">★ Free Desktop Companion for Windows 10 / 11</span>
               <h1>Magic Taskbar Village</h1>
               <p class="hero-subtitle" data-i18n="heroSubtitle">
-                Уютная живая пиксельная деревня прямо на панели задач и крышах твоих окон.
-                Снег оседает на браузере и редакторе кода, мужик расчищает сугробы лопатой,
-                а мимо проносятся НЛО, пингвины, лоси и редкие гости.
+                A cozy living pixel village right on your Windows taskbar and open windows.
+                Snow piles onto your browser and IDE, a villager shovels drifts away,
+                and UFOs, penguins, moose, and rare visitors drop by.
               </p>
 
               <ul class="meta-pills">
-                <li data-i18n="pillFree">100% бесплатно</li>
-                <li data-i18n="pillPortable">Один .exe · без установки</li>
-                <li data-i18n="pillEvents">15+ событий и Альбом</li>
-                <li data-i18n="pillOffline">Полностью оффлайн</li>
+                <li data-i18n="pillFree">100% Free</li>
+                <li data-i18n="pillPortable">Single .exe · No Install</li>
+                <li data-i18n="pillEvents">15+ Events &amp; Album</li>
+                <li data-i18n="pillOffline">Fully Offline</li>
               </ul>
 
               <div class="cta-row">
                 <a id="download-btn" class="btn btn-primary" href="#download-info">
                   <span aria-hidden="true">⬇</span>
-                  <span data-i18n="downloadBtn">Скачать для Windows</span>
+                  <span data-i18n="downloadBtn">Download for Windows</span>
                 </a>
 
                 <a id="hero-itch-btn" class="btn btn-itch" href="#" target="_blank" rel="noopener noreferrer" hidden>
                   <span aria-hidden="true">🎮</span>
-                  <span data-i18n="openItch">Открыть на itch.io</span>
+                  <span data-i18n="openItch">Open on itch.io</span>
                 </a>
 
                 <a id="hero-tg-btn" class="btn btn-tg" href="#" target="_blank" rel="noopener noreferrer" hidden>
                   <span aria-hidden="true">✈</span>
-                  <span data-i18n="openTg">Telegram-канал</span>
+                  <span data-i18n="openTg">Telegram Channel</span>
                 </a>
               </div>
 
               <div class="download-meta">
-                <span id="version-meta">v1.0.0 · Windows x64 · ~62.8 МБ</span>
+                <span id="version-meta">v1.0.0 · Windows x64 · ~63.2 MB</span>
                 <button type="button" id="open-smartscreen-btn" class="inline-link" data-i18n="smartScreenHintLink">
-                  Если Windows показал SmartScreen?
+                  Saw a Windows SmartScreen prompt?
                 </button>
               </div>
             </div>
@@ -102,7 +102,7 @@
               <div class="cover-frame">
                 <img
                   src="assets/img/cover.png"
-                  alt="Magic Taskbar Village — пиксельный деревенский домик, ёлка, снеговик, кот и мужик с лопатой на заснеженной панели задач Windows"
+                  alt="Magic Taskbar Village — pixel log cabin, pine tree, snowman, cat, and snow-shoveling villager on a snowy Windows taskbar"
                   data-i18n-alt="coverAlt"
                   fetchpriority="high"
                   width="630"
@@ -113,9 +113,9 @@
           </div>
 
           <!-- INTERACTIVE MINI TASKBAR STRIP -->
-          <div class="taskbar-demo" aria-label="Интерактивная мини-сцена деревни на панели задач" data-i18n-aria="demoAria">
+          <div class="taskbar-demo" aria-label="Interactive mini village preview on a Windows taskbar" data-i18n-aria="demoAria">
             <div class="demo-sky" id="demo-sky">
-              <span class="demo-hint" data-i18n="demoHint">Потяни мужика, кликни 2 раза (снеговик!) или нажми на НЛО ↓</span>
+              <span class="demo-hint" data-i18n="demoHint">Drag the villager, double-click for a snowman, or tap the UFO ↓</span>
 
               <div class="demo-ufo-wrap" id="demo-ufo-wrap">
                 <button type="button" class="demo-actor demo-ufo" id="actor-ufo" aria-label="НЛО" data-i18n-aria="actorUfo">
@@ -172,9 +172,9 @@
       <section class="section" id="trailers">
         <div class="container">
           <div class="section-header">
-            <h2 data-i18n="trailersTitle">Посмотри, как это живёт на рабочем столе</h2>
+            <h2 data-i18n="trailersTitle">See how it works</h2>
             <p data-i18n="trailersLead">
-              Короткие ролики сняты прямо на живом движке игры — воспроизводятся напрямую на сайте без VPN и YouTube.
+              Short clips captured directly in-engine — played natively right here with zero third-party embeds.
             </p>
           </div>
 
@@ -189,16 +189,16 @@
                   playsinline
                   width="1280"
                   height="720"
-                  poster="assets/img/trailer1_poster_ru.jpg"
+                  poster="assets/img/trailer1_poster_en.jpg"
                 >
-                  <source src="assets/video/trailer1_ru.mp4" type="video/mp4">
+                  <source src="assets/video/trailer1_en.mp4" type="video/mp4">
                 </video>
               </div>
               <div class="trailer-body">
-                <span class="trailer-tag" data-i18n="trailer1Tag">Трейлер #1 · 22 сек</span>
-                <h3 data-i18n="trailer1Title">Обзор деревни и событий</h3>
+                <span class="trailer-tag" data-i18n="trailer1Tag">Trailer #1 · 22 sec</span>
+                <h3 data-i18n="trailer1Title">Village &amp; Random Events Overview</h3>
                 <p data-i18n="trailer1Desc">
-                  Снег на окнах, уборка лопатой, случайные события (НЛО, йети, упряжка, пингвины) и уютный домик.
+                  Window snowfall, shoveling, surprise visitors (UFO, yeti, husky sled, penguins) and a warm cabin.
                 </p>
               </div>
             </article>
@@ -213,16 +213,16 @@
                   playsinline
                   width="1280"
                   height="720"
-                  poster="assets/img/trailer2_poster_ru.jpg"
+                  poster="assets/img/trailer2_poster_en.jpg"
                 >
-                  <source src="assets/video/trailer2_ru.mp4" type="video/mp4">
+                  <source src="assets/video/trailer2_en.mp4" type="video/mp4">
                 </video>
               </div>
               <div class="trailer-body">
-                <span class="trailer-tag" data-i18n="trailer2Tag">Трейлер #2 · 14 сек</span>
-                <h3 data-i18n="trailer2Title">Уборка на крыше окна и прыжок с парашютом</h3>
+                <span class="trailer-tag" data-i18n="trailer2Tag">Trailer #2 · 14 sec</span>
+                <h3 data-i18n="trailer2Title">Rooftop Shoveling &amp; Parachute Drop</h3>
                 <p data-i18n="trailer2Desc">
-                  Что произойдёт, если свернуть окно прямо в тот момент, когда мужик чистит на нём снег?
+                  What happens when you minimize an app window while the villager is busy clearing snow on top of it?
                 </p>
               </div>
             </article>

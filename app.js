@@ -40,7 +40,7 @@
       actorCat: "Кот",
       actorMan: "Деревенский мужик с лопатой — можно перетаскивать и дважды кликнуть для снеговика",
       actorDog: "Собака",
-      trailersTitle: "Посмотри, как это живёт на рабочем столе",
+      trailersTitle: "Посмотри, как это работает",
       trailersLead:
         "Короткие ролики сняты прямо на живом движке игры — воспроизводятся напрямую на сайте без VPN и YouTube.",
       trailer1Tag: "Трейлер #1 · 22 сек",
@@ -175,7 +175,7 @@
       actorCat: "Cat",
       actorMan: "Villager with shovel — drag him around or double-click to build a snowman",
       actorDog: "Dog",
-      trailersTitle: "See it alive on a real desktop",
+      trailersTitle: "See how it works",
       trailersLead:
         "Short clips captured directly in-engine — played natively right here with zero third-party embeds.",
       trailer1Tag: "Trailer #1 · 22 sec",
@@ -285,13 +285,19 @@
      ======================================================================== */
   const detectInitialLang = () => {
     try {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = (params.get("lang") || "").toLowerCase();
+      if (urlLang === "ru" || urlLang === "en") return urlLang;
+    } catch {
+      /* ignore URL parsing errors */
+    }
+    try {
       const saved = localStorage.getItem("mtv_lang");
       if (saved === "ru" || saved === "en") return saved;
     } catch {
       /* ignore storage errors */
     }
-    const navLang = (navigator.language || "ru").toLowerCase();
-    return navLang.startsWith("ru") || navLang.startsWith("be") || navLang.startsWith("kk") ? "ru" : "en";
+    return "en";
   };
 
   let currentLang = detectInitialLang();
