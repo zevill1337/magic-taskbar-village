@@ -117,6 +117,7 @@
       communityTitle: "Следи за обновлениями и новыми событиями",
       communityLead:
         "Выкладываем короткие ролики, делимся новыми пиксельными событиями и собираем идеи от игроков.",
+      footerIssues: "Сообщить о баге / предложить идею",
       closeDialog: "Закрыть",
       dialogOk: "Понятно",
       smartScreenTitle: "Как обойти предупреждение Windows SmartScreen",
@@ -252,6 +253,7 @@
       communityTitle: "Follow development & upcoming events",
       communityLead:
         "Short dev clips, new pixel-art events, and community ideas — pick your favorite platform.",
+      footerIssues: "Report a bug / Suggest an event",
       closeDialog: "Close",
       dialogOk: "Got it",
       smartScreenTitle: "How to pass Windows SmartScreen",
@@ -469,6 +471,13 @@
       const year = new Date().getFullYear();
       const author = CONFIG.authorName || "Magic Taskbar Village";
       footerCopy.textContent = `© ${year} ${author} · Windows Desktop Companion`;
+    }
+
+    const issuesLink = document.getElementById("footer-issues-link");
+    if (issuesLink && CONFIG.githubRepo && CONFIG.githubRepo.trim()) {
+      const repo = CONFIG.githubRepo.trim().replace(/^\/+|\/+$/g, "");
+      issuesLink.href = `https://github.com/${repo}/issues`;
+      issuesLink.hidden = false;
     }
 
     // Optional live GitHub Releases tag + download count lookup
