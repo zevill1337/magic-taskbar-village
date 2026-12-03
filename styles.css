@@ -379,6 +379,17 @@ body {
   border-color: #54c4ff;
 }
 
+.btn-donate {
+  background: rgba(255, 168, 76, 0.14);
+  color: #ffe2b8;
+  border-color: rgba(255, 184, 96, 0.45);
+}
+
+.btn-donate:hover {
+  background: rgba(255, 168, 76, 0.26);
+  border-color: var(--accent-amber);
+}
+
 .download-meta {
   display: flex;
   flex-wrap: wrap;

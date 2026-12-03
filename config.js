@@ -26,9 +26,10 @@ window.SITE_CONFIG = {
   links: {
     itch: "",         // Например: "https://yourname.itch.io/magic-taskbar-village"
     telegram: "",     // Например: "https://t.me/magictaskbarvillage"
-    youtube: "",      // Например: "https://www.youtube.com/@magictaskbarvillage"
+    youtube: "https://www.youtube.com/channel/UCUExL3EDgrlsbg90raruAkw",
+    tiktokEn: "https://www.tiktok.com/@m.taskbar.village",
     tiktokRu: "",     // Например: "https://www.tiktok.com/@..."
-    tiktokEn: "",     // Например: "https://www.tiktok.com/@..."
+    donationAlerts: "https://www.donationalerts.com/r/magictaskbarvillage",
     boosty: "",       // Например: "https://boosty.to/..."
     reddit: "",       // Например: "https://www.reddit.com/user/..."
     vk: "",           // Например: "https://vk.com/..."

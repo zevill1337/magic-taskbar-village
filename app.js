@@ -30,6 +30,7 @@
       downloadBtn: "Скачать для Windows",
       openItch: "Открыть на itch.io",
       openTg: "Telegram-канал",
+      openDonate: "Поддержать",
       smartScreenHintLink: "Если Windows показал SmartScreen?",
       coverAlt:
         "Magic Taskbar Village: пиксельный домик, ёлка, снеговик, кот и мужик с лопатой на заснеженной панели задач Windows",
@@ -170,6 +171,7 @@
       downloadBtn: "Download for Windows",
       openItch: "Open on itch.io",
       openTg: "Telegram Channel",
+      openDonate: "Support",
       smartScreenHintLink: "Saw a Windows SmartScreen prompt?",
       coverAlt:
         "Magic Taskbar Village: pixel log cabin, pine tree, snowman, cat, and villager with a shovel on a snowy Windows taskbar",
@@ -474,6 +476,12 @@
       tgBtn.hidden = false;
     }
 
+    const donateBtn = document.getElementById("hero-donate-btn");
+    if (donateBtn && LINKS.donationAlerts && LINKS.donationAlerts.trim()) {
+      donateBtn.href = LINKS.donationAlerts.trim();
+      donateBtn.hidden = false;
+    }
+
     const footerCopy = document.getElementById("footer-copy");
     if (footerCopy) {
       const year = new Date().getFullYear();
@@ -514,8 +522,9 @@
     { key: "itch", labelRu: "itch.io", labelEn: "itch.io", color: "#fa5c5c" },
     { key: "telegram", labelRu: "Telegram-канал", labelEn: "Telegram", color: "#2aabee" },
     { key: "youtube", labelRu: "YouTube", labelEn: "YouTube", color: "#ff4e4e" },
-    { key: "tiktokRu", labelRu: "TikTok (RU)", labelEn: "TikTok (RU)", color: "#4ef2c4" },
-    { key: "tiktokEn", labelRu: "TikTok (EN)", labelEn: "TikTok (EN)", color: "#ff6b9d" },
+    { key: "tiktokEn", labelRu: "TikTok (EN)", labelEn: "TikTok (EN)", singleLabel: "TikTok", color: "#ff6b9d" },
+    { key: "tiktokRu", labelRu: "TikTok (RU)", labelEn: "TikTok (RU)", singleLabel: "TikTok", color: "#4ef2c4" },
+    { key: "donationAlerts", labelRu: "Поддержать (DonationAlerts)", labelEn: "Support (DonationAlerts)", color: "#ffae34" },
     { key: "boosty", labelRu: "Поддержать на Boosty", labelEn: "Support on Boosty", color: "#f15f2c" },
     { key: "reddit", labelRu: "Reddit", labelEn: "Reddit", color: "#ff6b35" },
     { key: "vk", labelRu: "VK", labelEn: "VK", color: "#4c9aff" }
@@ -527,13 +536,18 @@
     const navItem = document.getElementById("nav-community-item");
     if (!section || !grid) return;
 
+    const bothTiktoks = Boolean(
+      LINKS.tiktokEn && LINKS.tiktokEn.trim() && LINKS.tiktokRu && LINKS.tiktokRu.trim()
+    );
+
     const active = [];
     for (const def of SOCIAL_DEFS) {
       const url = LINKS[def.key] && LINKS[def.key].trim();
       if (url) {
+        const useSingle = def.singleLabel && !bothTiktoks;
         active.push({
           url,
-          label: currentLang === "ru" ? def.labelRu : def.labelEn,
+          label: useSingle ? def.singleLabel : (currentLang === "ru" ? def.labelRu : def.labelEn),
           color: def.color
         });
       }

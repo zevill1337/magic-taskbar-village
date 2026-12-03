@@ -41,4 +41,10 @@ Because this is a personal project without a paid code-signing certificate, Wind
 2. Run `MagicTaskbarVillage.exe`.
 3. Click "More info", then "Run anyway".
 
+## Links
+
+- [YouTube](https://www.youtube.com/channel/UCUExL3EDgrlsbg90raruAkw)
+- [TikTok](https://www.tiktok.com/@m.taskbar.village)
+- [Support on DonationAlerts](https://www.donationalerts.com/r/magictaskbarvillage)
+
 Found a bug or have an idea for a new event? Open a thread in [Issues](https://github.com/zevill1337/magic-taskbar-village/issues).
