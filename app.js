@@ -586,20 +586,22 @@
       issuesLink.hidden = false;
     }
 
-    // Optional live GitHub Releases tag + download count lookup
+    // Optional live GitHub Releases tag + cumulative download count across ALL releases
     if (CONFIG.githubRepo && CONFIG.githubRepo.trim()) {
       const repo = CONFIG.githubRepo.trim().replace(/^\/+|\/+$/g, "");
-      fetch(`https://api.github.com/repos/${repo}/releases/latest`, {
+      fetch(`https://api.github.com/repos/${repo}/releases?per_page=100`, {
         headers: { Accept: "application/vnd.github+json" }
       })
         .then((res) => (res.ok ? res.json() : null))
-        .then((data) => {
-          if (!data) return;
-          if (data.tag_name) liveVersion = data.tag_name;
-          if (Array.isArray(data.assets)) {
-            const total = data.assets.reduce((acc, a) => acc + (a.download_count || 0), 0);
-            if (total > 0) liveDownloads = total;
-          }
+        .then((releases) => {
+          if (!Array.isArray(releases) || releases.length === 0) return;
+          const latest = releases.find((r) => !r.draft && !r.prerelease) || releases[0];
+          if (latest && latest.tag_name) liveVersion = latest.tag_name;
+          const total = releases.reduce((sum, rel) => {
+            if (!Array.isArray(rel.assets)) return sum;
+            return sum + rel.assets.reduce((acc, a) => acc + (a.download_count || 0), 0);
+          }, 0);
+          if (total > 0) liveDownloads = total;
           updateVersionMeta();
         })
         .catch(() => {
