@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
 
   // Ссылки на площадки и соцсети — оставь "" пока аккаунт не создан
   links: {
-    itch: "",         // Например: "https://yourname.itch.io/magic-taskbar-village"
+    itch: "https://zevill1337.itch.io/magic-taskbar-village",
     telegram: "",     // Например: "https://t.me/magictaskbarvillage"
     youtube: "https://www.youtube.com/channel/UCUExL3EDgrlsbg90raruAkw",
     tiktokEn: "https://www.tiktok.com/@m.taskbar.village",

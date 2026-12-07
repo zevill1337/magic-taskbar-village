@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://zevill1337.github.io/magic-taskbar-village/">Website (EN)</a> ·
   <a href="https://zevill1337.github.io/magic-taskbar-village/?lang=ru">Website (RU)</a> ·
+  <a href="https://zevill1337.itch.io/magic-taskbar-village">itch.io</a> ·
   <a href="https://github.com/zevill1337/magic-taskbar-village/releases/latest/download/MagicTaskbarVillage_Public_Portable.zip">Download for Windows</a> ·
   <a href="https://github.com/zevill1337/magic-taskbar-village/issues">Bugs &amp; Ideas</a>
 </p>
@@ -43,6 +44,7 @@ Because this is a personal project without a paid code-signing certificate, Wind
 
 ## Links
 
+- [itch.io](https://zevill1337.itch.io/magic-taskbar-village)
 - [YouTube](https://www.youtube.com/channel/UCUExL3EDgrlsbg90raruAkw)
 - [TikTok](https://www.tiktok.com/@m.taskbar.village)
 - [Support on DonationAlerts](https://www.donationalerts.com/r/magictaskbarvillage)
