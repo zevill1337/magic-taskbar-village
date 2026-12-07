@@ -12,9 +12,15 @@ window.SITE_CONFIG = {
   githubRepo: "zevill1337/magic-taskbar-village",
 
   // Имя архива в GitHub Releases и текущая версия (обновится автоматически с GitHub API, если указан githubRepo)
-  releaseAssetName: "MagicTaskbarVillage_Public_Portable.zip",
-  fallbackVersion: "v1.0.0",
-  fileSizeMB: "63.2",
+  releaseAssetName: "MagicTaskbarVillage-Windows-x64.zip",
+  fallbackVersion: "v1.1.0",
+  fileSizeMB: "38.0",
+
+  // Linux сборки (x64 и arm64) в GitHub Releases
+  linuxX64AssetName: "MagicTaskbarVillage-Linux-x64.tar.gz",
+  linuxX64SizeMB: "38.9",
+  linuxArm64AssetName: "MagicTaskbarVillage-Linux-arm64.tar.gz",
+  linuxArm64SizeMB: "37.1",
 
   // Прямая альтернативная ссылка на скачивание (если захочешь указать зеркало вручную; иначе берётся из githubRepo)
   directDownloadUrl: "",

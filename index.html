@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Magic Taskbar Village | Pixel winter village for Windows</title>
-  <meta name="description" content="A small pixel winter village on your Windows taskbar: snow on open windows, a snow-shoveling villager, and secret events to find.">
+  <title>Magic Taskbar Village | Pixel winter village for Windows &amp; Linux</title>
+  <meta name="description" content="A small pixel winter village on your Windows and Linux desktop: snow on open windows, a snow-shoveling villager, and secret events to find.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Magic Taskbar Village">
-  <meta property="og:description" content="A small pixel winter village on your Windows taskbar: snow on open windows, a snow-shoveling villager, and secret events to find.">
+  <meta property="og:description" content="A small pixel winter village on your Windows and Linux desktop: snow on open windows, a snow-shoveling villager, and secret events to find.">
   <meta property="og:image" content="assets/img/banner.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#081022">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to content</a>
@@ -58,17 +58,17 @@
         <div class="container">
           <div class="hero-grid">
             <div class="hero-copy">
-              <span class="eyebrow" data-i18n="heroEyebrow">Desktop toy for Windows 10 and 11</span>
+              <span class="eyebrow" data-i18n="heroEyebrow">Desktop toy for Windows and Linux</span>
               <h1>Magic Taskbar Village</h1>
               <p class="hero-subtitle" data-i18n="heroSubtitle">
-                A small pixel village that sits on your Windows taskbar and open windows.
+                A small pixel village that sits on your Windows or Linux taskbar and open windows.
                 Snow piles up while you work, a villager comes out to shovel it, and random winter visitors
                 show up now and then.
               </p>
 
               <ul class="meta-pills">
                 <li data-i18n="pillFree">Free</li>
-                <li data-i18n="pillPortable">Single .exe, no installer</li>
+                <li data-i18n="pillPortable">Portable, no installer</li>
                 <li data-i18n="pillEvents">Secret events and Album</li>
                 <li data-i18n="pillOffline">Works offline</li>
               </ul>
@@ -77,6 +77,11 @@
                 <a id="download-btn" class="btn btn-primary" href="#download-info">
                   <span aria-hidden="true">⬇</span>
                   <span data-i18n="downloadBtn">Download for Windows</span>
+                </a>
+
+                <a id="download-linux-btn" class="btn btn-linux" href="#faq">
+                  <span aria-hidden="true">⬇</span>
+                  <span data-i18n="downloadLinuxBtn">Download for Linux</span>
                 </a>
 
                 <a id="hero-itch-btn" class="btn btn-itch" href="#" target="_blank" rel="noopener noreferrer" hidden>
@@ -96,9 +101,13 @@
               </div>
 
               <div class="download-meta">
-                <span id="version-meta">v1.0.0 · Windows x64 · ~63.2 MB</span>
+                <span id="version-meta">v1.1.0 · Windows &amp; Linux · ~38.0 MB</span>
+                <a id="download-linux-arm64-link" class="inline-link" href="#faq" data-i18n="linuxArm64Link">Linux ARM64</a>
                 <button type="button" id="open-smartscreen-btn" class="inline-link" data-i18n="smartScreenHintLink">
-                  Saw a Windows SmartScreen prompt?
+                  Windows SmartScreen?
+                </button>
+                <button type="button" id="open-linux-guide-btn" class="inline-link" data-i18n="linuxGuideLink">
+                  How to run on Linux
                 </button>
               </div>
             </div>
@@ -302,7 +311,7 @@
               </div>
               <h3 data-i18n="feat6Title">Portable and offline</h3>
               <p data-i18n="feat6Desc">
-                Unzip MagicTaskbarVillage.exe and run it. There is no installer, no account, and it works offline with English and Russian built in.
+                Unzip and run on Windows (single .exe) or Linux (./run.sh). No installer, no account, works offline with English and Russian built in.
               </p>
             </article>
           </div>
@@ -392,7 +401,7 @@
           <div class="section-header">
             <h2 data-i18n="faqTitle">Install and FAQ</h2>
             <p data-i18n="faqLead">
-              Unzip the archive and run MagicTaskbarVillage.exe.
+              Unzip and run MagicTaskbarVillage.exe on Windows, or extract the tar.gz and launch ./run.sh on Linux.
             </p>
           </div>
 
@@ -428,10 +437,19 @@
             </details>
 
             <details>
-              <summary data-i18n="faq4Q">What do I need to run it?</summary>
+              <summary data-i18n="faq4Q">What systems are supported?</summary>
               <div class="faq-answer">
                 <p data-i18n="faq4A">
-                  64-bit Windows 10 or Windows 11. Everything is packed into a single portable file, so you do not need to install anything else.
+                  64-bit Windows 10/11 and 64-bit Linux (x64 and ARM64). All builds are self-contained, so you do not need to install .NET or any extra runtime.
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary data-i18n="faq5Q">How does it work on Linux (X11 vs Wayland)?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faq5A">
+                  Extract the .tar.gz archive and run ./run.sh. On X11, snow settles on both the taskbar and open windows. On Wayland, it runs via XWayland with snow and all events along the bottom of the screen (Wayland restricts apps from reading other window positions). On GNOME, right-click the cabin directly if tray icons are hidden.
                 </p>
               </div>
             </details>
@@ -463,7 +481,7 @@
           <a id="footer-issues-link" class="footer-link" href="#" target="_blank" rel="noopener noreferrer" hidden data-i18n="footerIssues">
             Report a bug / Suggest an event
           </a>
-          <span id="footer-copy">© 2026 zevill1337 · Windows Desktop Companion</span>
+          <span id="footer-copy">© 2026 zevill1337 · Windows &amp; Linux Desktop Companion</span>
         </div>
       </div>
     </footer>
@@ -487,7 +505,7 @@
     </div>
   </dialog>
 
-  <script src="config.js?v=7"></script>
-  <script src="app.js?v=7"></script>
+  <script src="config.js?v=8"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>

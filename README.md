@@ -5,14 +5,15 @@
 <h1 align="center">Magic Taskbar Village</h1>
 
 <p align="center">
-  A small pixel winter village that lives on your Windows taskbar and open windows.
+  A small pixel winter village that lives on your Windows and Linux taskbar and open windows.
 </p>
 
 <p align="center">
   <a href="https://zevill1337.github.io/magic-taskbar-village/">Website (EN)</a> ·
   <a href="https://zevill1337.github.io/magic-taskbar-village/?lang=ru">Website (RU)</a> ·
-  <a href="https://zevill1337.itch.io/magic-taskbar-village">itch.io</a> ·
-  <a href="https://github.com/zevill1337/magic-taskbar-village/releases/latest/download/MagicTaskbarVillage_Public_Portable.zip">Download for Windows</a> ·
+  <a href="https://github.com/zevill1337/magic-taskbar-village/releases/latest/download/MagicTaskbarVillage-Windows-x64.zip">Download Windows</a> ·
+  <a href="https://github.com/zevill1337/magic-taskbar-village/releases/latest/download/MagicTaskbarVillage-Linux-x64.tar.gz">Download Linux (x64)</a> ·
+  <a href="https://github.com/zevill1337/magic-taskbar-village/releases/latest/download/MagicTaskbarVillage-Linux-arm64.tar.gz">Linux (ARM64)</a> ·
   <a href="https://github.com/zevill1337/magic-taskbar-village/issues">Bugs &amp; Ideas</a>
 </p>
 
@@ -24,7 +25,7 @@ I made this app through vibe-coding with Antigravity just for myself, with no re
 
 Snow falls onto your taskbar and open windows while a little villager comes out of his cabin to shovel it away. Every now and then something odd shows up, like penguins or a UFO, along with other events I would rather leave as surprises. Anything you see gets saved in the Event Album.
 
-It runs as a single portable `MagicTaskbarVillage.exe` on 64-bit Windows 10 and 11. There is no installer, it works offline, and it pauses when you open a fullscreen game or video. Both English and Russian are built in.
+All builds are self-contained and portable, with no installer, no account, and offline support. It pauses automatically during fullscreen games or videos, and both English and Russian are built in.
 
 ## Controls
 
@@ -34,17 +35,28 @@ It runs as a single portable `MagicTaskbarVillage.exe` on 64-bit Windows 10 and 
 - Shake an open window to knock snow off its roof, or minimize a window while the villager is standing on it.
 - Right-click the tray icon near the clock for the Event Album, language, sound, snowfall settings, and autostart.
 
-## Windows SmartScreen
+## Windows
 
 Because this is a personal project without a paid code-signing certificate, Windows SmartScreen will probably warn you on the first run.
 
-1. Unzip `MagicTaskbarVillage_Public_Portable.zip`.
+1. Unzip `MagicTaskbarVillage-Windows-x64.zip`.
 2. Run `MagicTaskbarVillage.exe`.
 3. Click "More info", then "Run anyway".
 
+## Linux (x64 & ARM64)
+
+1. Extract the archive and launch `./run.sh`:
+   ```bash
+   tar -xzf MagicTaskbarVillage-Linux-x64.tar.gz
+   cd MagicTaskbarVillage-Linux-x64
+   ./run.sh
+   ```
+   *(Use `MagicTaskbarVillage-Linux-arm64.tar.gz` for Raspberry Pi or ARM64 laptops.)*
+2. **X11** (Mint, XFCE, KDE X11, Ubuntu X11): full support, including snow on open windows and mouse snow interaction.
+3. **Wayland** (GNOME, KDE 6 Wayland, Hyprland): runs via XWayland with snow and all events along the bottom edge of the screen. On vanilla GNOME, right-click the cabin directly if system tray icons are hidden.
+
 ## Links
 
-- [itch.io](https://zevill1337.itch.io/magic-taskbar-village)
 - [YouTube](https://www.youtube.com/channel/UCUExL3EDgrlsbg90raruAkw)
 - [TikTok](https://www.tiktok.com/@m.taskbar.village)
 - [Support on DonationAlerts](https://www.donationalerts.com/r/magictaskbarvillage)

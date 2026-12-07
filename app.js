@@ -9,7 +9,7 @@
      ======================================================================== */
   const I18N = {
     ru: {
-      pageTitle: "Magic Taskbar Village | Пиксельная деревня на панели задач Windows",
+      pageTitle: "Magic Taskbar Village | Пиксельная деревня для Windows и Linux",
       skipToContent: "Перейти к содержимому",
       navLabel: "Основная навигация",
       navTrailers: "Трейлеры",
@@ -20,18 +20,21 @@
       langSwitchLabel: "Выбор языка",
       snowPause: "Пауза снега",
       snowPlay: "Включить снег",
-      heroEyebrow: "Зимняя игрушка для Windows 10 и 11",
+      heroEyebrow: "Зимняя игрушка для Windows и Linux",
       heroSubtitle:
-        "Небольшая пиксельная деревня, которая живёт на панели задач и открытых окнах Windows. Пока ты работаешь, падает снег, мужик выходит чистить сугробы, а иногда заглядывают случайные гости.",
+        "Небольшая пиксельная деревня, которая живёт на панели задач и открытых окнах Windows и Linux. Пока ты работаешь, падает снег, мужик выходит чистить сугробы, а иногда заглядывают случайные гости.",
       pillFree: "Бесплатно",
-      pillPortable: "Один .exe, без установки",
+      pillPortable: "Портативно, без установки",
       pillEvents: "Секретные события и Альбом",
       pillOffline: "Работает оффлайн",
       downloadBtn: "Скачать для Windows",
+      downloadLinuxBtn: "Скачать для Linux",
+      linuxArm64Link: "Linux ARM64",
       openItch: "Открыть на itch.io",
       openTg: "Telegram-канал",
       openDonate: "Поддержать",
-      smartScreenHintLink: "Если Windows показал SmartScreen?",
+      smartScreenHintLink: "Windows SmartScreen?",
+      linuxGuideLink: "Как запустить на Linux",
       coverAlt:
         "Magic Taskbar Village: пиксельный домик, ёлка, снеговик, кот и мужик с лопатой на заснеженной панели задач Windows",
       demoAria: "Интерактивная мини-сцена деревни на панели задач",
@@ -72,7 +75,7 @@
         "Простые 8-битные звуки, настройка снега и автоматическая пауза в полноэкранных играх и видео. Всё управляется из меню в трее.",
       feat6Title: "Портативно и оффлайн",
       feat6Desc:
-        "Распакуй MagicTaskbarVillage.exe и запускай. Установщик и аккаунт не нужны, работает оффлайн, внутри есть русский и английский языки.",
+        "Распакуй и запускай на Windows (один .exe) или Linux (./run.sh). Установщик и аккаунт не нужны, работает оффлайн, внутри русский и английский языки.",
       controlsTitle: "Основное управление",
       controlsLead:
         "С деревней можно играть прямо на рабочем столе, а заодно найти пару скрытых мелочей.",
@@ -104,7 +107,7 @@
       aboutBody:
         "Я сделал это приложение вайбкодингом с помощью Antigravity просто для себя, без планов куда-то его выкладывать. Друзья и знакомые увидели его у меня на экране и попросили поделиться, поэтому я выложил его в общий доступ.",
       faqTitle: "Установка и FAQ",
-      faqLead: "Распакуй архив и запусти MagicTaskbarVillage.exe.",
+      faqLead: "На Windows распакуй архив и запусти MagicTaskbarVillage.exe, на Linux — распакуй .tar.gz и запусти ./run.sh.",
       faq1Q: "Windows SmartScreen показал предупреждение. Это безопасно?",
       faq1A1:
         "Да. Windows показывает такое окно при первом запуске любых новых программ без платной цифровой подписи.",
@@ -116,9 +119,12 @@
       faq3Q: "Где открыть Альбом событий и настройки?",
       faq3A:
         "Нажмите правой кнопкой мыши по иконке деревни в трее рядом с часами. Там открываются Альбом событий, смена языка (RU/EN), звук, настройки снега и автозапуск.",
-      faq4Q: "Что нужно для запуска?",
+      faq4Q: "Какие системы поддерживаются?",
       faq4A:
-        "64-битная Windows 10 или Windows 11. Всё упаковано в один портативный файл, доустанавливать ничего не нужно.",
+        "64-битные Windows 10/11 и Linux (x64 и ARM64). Все сборки полностью автономные, устанавливать .NET или дополнительные библиотеки не нужно.",
+      faq5Q: "Как приложение работает на Linux (X11 и Wayland)?",
+      faq5A:
+        "Распакуй архив .tar.gz и запусти ./run.sh. На X11 снег ложится и на панель задач, и на открытые окна. На Wayland работает через XWayland (снег и все события внизу экрана, так как Wayland ограничивает чтение чужих окон). В чистом GNOME меню всегда можно открыть правым кликом по домику.",
       communityTitle: "Обновления и новые события",
       communityLead:
         "Здесь будут короткие ролики, обновления и сбор идей для новых событий.",
@@ -127,14 +133,17 @@
       dialogOk: "Понятно",
       smartScreenTitle: "Как обойти предупреждение Windows SmartScreen",
       smartScreenHtml:
-        "<p>Поскольку это личный проект без платной цифровой подписи, Windows, скорее всего, покажет предупреждение при первом запуске:</p><ol><li>Распакуйте <code>MagicTaskbarVillage_Public_Portable.zip</code> в любую папку.</li><li>Запустите <code>MagicTaskbarVillage.exe</code>.</li><li>Нажмите <strong>«Подробнее»</strong> (More info), затем <strong>«Выполнить в любом случае»</strong> (Run anyway).</li></ol><p>Приложение работает локально и не требует интернета.</p>",
+        "<p>Поскольку это личный проект без платной цифровой подписи, Windows, скорее всего, покажет предупреждение при первом запуске:</p><ol><li>Распакуйте <code>MagicTaskbarVillage-Windows-x64.zip</code> в любую папку.</li><li>Запустите <code>MagicTaskbarVillage.exe</code>.</li><li>Нажмите <strong>«Подробнее»</strong> (More info), затем <strong>«Выполнить в любом случае»</strong> (Run anyway).</li></ol><p>Приложение работает локально и не требует интернета.</p>",
+      linuxGuideTitle: "Как запустить на Linux",
+      linuxGuideHtml:
+        "<p>Сборка полностью автономная (.NET не требуется). Для обычных ПК и Steam Deck подходит <code>Linux-x64</code>, для Raspberry Pi и ARM-ноутбуков — <code>Linux-arm64</code>:</p><ol><li>Распакуйте архив: <code>tar -xzf MagicTaskbarVillage-Linux-x64.tar.gz</code></li><li>Перейдите в папку и запустите: <code>cd MagicTaskbarVillage-Linux-x64 &amp;&amp; ./run.sh</code></li></ol><p>На <strong>X11</strong> снег ложится и на панель задач, и на открытые окна. На <strong>Wayland</strong> работает через XWayland вдоль нижней кромки экрана. В GNOME открыть меню и Альбом всегда можно правым кликом по домику.</p>",
       noReleaseTitle: "Ссылка на скачивание ещё не подключена",
       noReleaseHtml:
-        "<p>Когда в <code>config.js</code> указан GitHub-репозиторий, эта кнопка скачивает <code>MagicTaskbarVillage_Public_Portable.zip</code> из GitHub Releases.</p>",
+        "<p>Когда в <code>config.js</code> указан GitHub-репозиторий, эта кнопка скачивает актуальную сборку из GitHub Releases.</p>",
       versionMeta: (ver, size, dl) =>
         dl != null
-          ? `${ver} · Windows x64 · ~${size} МБ · ${dl.toLocaleString("ru-RU")} скачиваний`
-          : `${ver} · Windows x64 · ~${size} МБ`,
+          ? `${ver} · Windows и Linux · ~${size} МБ · ${dl.toLocaleString("ru-RU")} скачиваний`
+          : `${ver} · Windows и Linux · ~${size} МБ`,
       quotesMan: [
         "Опять всё замело…",
         "Только почистил, и снова сугроб!",
@@ -150,7 +159,7 @@
       quotesUfo: ["Бззз-бип… 🛸", "Сканируем сугробы…"]
     },
     en: {
-      pageTitle: "Magic Taskbar Village | Pixel winter village for Windows",
+      pageTitle: "Magic Taskbar Village | Pixel winter village for Windows & Linux",
       skipToContent: "Skip to content",
       navLabel: "Main navigation",
       navTrailers: "Trailers",
@@ -161,18 +170,21 @@
       langSwitchLabel: "Language selector",
       snowPause: "Pause Snow",
       snowPlay: "Play Snow",
-      heroEyebrow: "Desktop toy for Windows 10 and 11",
+      heroEyebrow: "Desktop toy for Windows and Linux",
       heroSubtitle:
-        "A small pixel village that sits on your Windows taskbar and open windows. Snow piles up while you work, a villager comes out to shovel it, and random winter visitors show up now and then.",
+        "A small pixel village that sits on your Windows or Linux taskbar and open windows. Snow piles up while you work, a villager comes out to shovel it, and random winter visitors show up now and then.",
       pillFree: "Free",
-      pillPortable: "Single .exe, no installer",
+      pillPortable: "Portable, no installer",
       pillEvents: "Secret events and Album",
       pillOffline: "Works offline",
       downloadBtn: "Download for Windows",
+      downloadLinuxBtn: "Download for Linux",
+      linuxArm64Link: "Linux ARM64",
       openItch: "Open on itch.io",
       openTg: "Telegram Channel",
       openDonate: "Support",
-      smartScreenHintLink: "Saw a Windows SmartScreen prompt?",
+      smartScreenHintLink: "Windows SmartScreen?",
+      linuxGuideLink: "How to run on Linux",
       coverAlt:
         "Magic Taskbar Village: pixel log cabin, pine tree, snowman, cat, and villager with a shovel on a snowy Windows taskbar",
       demoAria: "Interactive mini village preview on a Windows taskbar",
@@ -213,7 +225,7 @@
         "Simple 8-bit sounds, adjustable snowfall, and automatic pause during fullscreen games or videos. Everything lives in the system tray menu.",
       feat6Title: "Portable and offline",
       feat6Desc:
-        "Unzip MagicTaskbarVillage.exe and run it. There is no installer, no account, and it works offline with English and Russian built in.",
+        "Unzip and run on Windows (single .exe) or Linux (./run.sh). No installer, no account, works offline with English and Russian built in.",
       controlsTitle: "Basic controls",
       controlsLead:
         "You can mess around with the village right on your desktop, and there are a few extra things to find on your own.",
@@ -245,7 +257,7 @@
       aboutBody:
         "I made this app through vibe-coding with Antigravity just for myself, with no real plans to release it. Friends and people around me saw it on my screen and asked for a copy, so I put it online for anyone who wants it.",
       faqTitle: "Install and FAQ",
-      faqLead: "Unzip the archive and run MagicTaskbarVillage.exe.",
+      faqLead: "Unzip and run MagicTaskbarVillage.exe on Windows, or extract the tar.gz and launch ./run.sh on Linux.",
       faq1Q: "Windows SmartScreen showed a warning. Is it safe?",
       faq1A1:
         "Yes. Windows shows that warning on any new independent app that does not have a paid digital signature.",
@@ -256,10 +268,13 @@
         "Regular mouse clicks pass straight through to your desktop, and the app pauses when you open fullscreen games or videos.",
       faq3Q: "Where are the Event Album and settings?",
       faq3A:
-        "Right-click the village icon in your Windows system tray near the clock to open the Event Album, switch language (EN/RU), change sound or snowfall settings, or turn on autostart.",
-      faq4Q: "What do I need to run it?",
+        "Right-click the village icon in your system tray near the clock to open the Event Album, switch language (EN/RU), change sound or snowfall settings, or turn on autostart.",
+      faq4Q: "What systems are supported?",
       faq4A:
-        "64-bit Windows 10 or Windows 11. Everything is packed into a single portable file, so you do not need to install anything else.",
+        "64-bit Windows 10/11 and 64-bit Linux (x64 and ARM64). All builds are self-contained, so you do not need to install .NET or any extra runtime.",
+      faq5Q: "How does it work on Linux (X11 vs Wayland)?",
+      faq5A:
+        "Extract the .tar.gz archive and run ./run.sh. On X11, snow settles on both the taskbar and open windows. On Wayland, it runs via XWayland with snow and all events along the bottom of the screen (Wayland restricts apps from reading other window positions). On GNOME, right-click the cabin directly if tray icons are hidden.",
       communityTitle: "Updates and upcoming events",
       communityLead:
         "Short clips, updates, and a place to share ideas for new events.",
@@ -268,14 +283,17 @@
       dialogOk: "Got it",
       smartScreenTitle: "How to pass Windows SmartScreen",
       smartScreenHtml:
-        "<p>Because this is a personal project without a paid digital signature, Windows will probably warn you on the first run:</p><ol><li>Unzip <code>MagicTaskbarVillage_Public_Portable.zip</code> to any folder.</li><li>Run <code>MagicTaskbarVillage.exe</code>.</li><li>Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li></ol><p>The app runs locally and does not need an internet connection.</p>",
+        "<p>Because this is a personal project without a paid digital signature, Windows will probably warn you on the first run:</p><ol><li>Unzip <code>MagicTaskbarVillage-Windows-x64.zip</code> to any folder.</li><li>Run <code>MagicTaskbarVillage.exe</code>.</li><li>Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li></ol><p>The app runs locally and does not need an internet connection.</p>",
+      linuxGuideTitle: "How to run on Linux",
+      linuxGuideHtml:
+        "<p>Self-contained build (no .NET install needed). Use <code>Linux-x64</code> for PCs, laptops, and Steam Deck, or <code>Linux-arm64</code> for Raspberry Pi and ARM laptops:</p><ol><li>Extract: <code>tar -xzf MagicTaskbarVillage-Linux-x64.tar.gz</code></li><li>Launch: <code>cd MagicTaskbarVillage-Linux-x64 &amp;&amp; ./run.sh</code></li></ol><p>On <strong>X11</strong>, snow settles on open windows and the panel. On <strong>Wayland</strong>, it runs via XWayland along the bottom edge. On vanilla GNOME, right-click the cabin directly if tray icons are hidden.</p>",
       noReleaseTitle: "Download link not configured yet",
       noReleaseHtml:
-        "<p>Once <code>githubRepo</code> is set in <code>config.js</code>, this button downloads <code>MagicTaskbarVillage_Public_Portable.zip</code> from GitHub Releases.</p>",
+        "<p>Once <code>githubRepo</code> is set in <code>config.js</code>, this button downloads the latest build from GitHub Releases.</p>",
       versionMeta: (ver, size, dl) =>
         dl != null
-          ? `${ver} · Windows x64 · ~${size} MB · ${dl.toLocaleString("en-US")} downloads`
-          : `${ver} · Windows x64 · ~${size} MB`,
+          ? `${ver} · Windows & Linux · ~${size} MB · ${dl.toLocaleString("en-US")} downloads`
+          : `${ver} · Windows & Linux · ~${size} MB`,
       quotesMan: [
         "Snowed in again…",
         "Just shoveled that drift!",
@@ -434,16 +452,24 @@
     openInfoModal(dict.smartScreenTitle, dict.smartScreenHtml);
   });
 
+  document.getElementById("open-linux-guide-btn")?.addEventListener("click", () => {
+    const dict = I18N[currentLang];
+    openInfoModal(dict.linuxGuideTitle, dict.linuxGuideHtml);
+  });
+
+  const getAssetUrl = (assetName) => {
+    if (CONFIG.githubRepo && CONFIG.githubRepo.trim() && assetName) {
+      const repo = CONFIG.githubRepo.trim().replace(/^\/+|\/+$/g, "");
+      return `https://github.com/${repo}/releases/latest/download/${encodeURIComponent(assetName)}`;
+    }
+    return "";
+  };
+
   const getDownloadUrl = () => {
     if (CONFIG.directDownloadUrl && CONFIG.directDownloadUrl.trim()) {
       return CONFIG.directDownloadUrl.trim();
     }
-    if (CONFIG.githubRepo && CONFIG.githubRepo.trim()) {
-      const repo = CONFIG.githubRepo.trim().replace(/^\/+|\/+$/g, "");
-      const asset = encodeURIComponent(CONFIG.releaseAssetName || "MagicTaskbarVillage_Public_Portable.zip");
-      return `https://github.com/${repo}/releases/latest/download/${asset}`;
-    }
-    return "";
+    return getAssetUrl(CONFIG.releaseAssetName || "MagicTaskbarVillage-Windows-x64.zip");
   };
 
   const setupDownloadAndQuickLinks = () => {
@@ -462,6 +488,20 @@
           openInfoModal(dict.noReleaseTitle, dict.noReleaseHtml);
         });
       }
+    }
+
+    const linuxBtn = document.getElementById("download-linux-btn");
+    const linuxUrl = getAssetUrl(CONFIG.linuxX64AssetName || "MagicTaskbarVillage-Linux-x64.tar.gz");
+    if (linuxBtn && linuxUrl) {
+      linuxBtn.href = linuxUrl;
+      linuxBtn.setAttribute("download", "");
+    }
+
+    const linuxArmLink = document.getElementById("download-linux-arm64-link");
+    const linuxArmUrl = getAssetUrl(CONFIG.linuxArm64AssetName || "MagicTaskbarVillage-Linux-arm64.tar.gz");
+    if (linuxArmLink && linuxArmUrl) {
+      linuxArmLink.href = linuxArmUrl;
+      linuxArmLink.setAttribute("download", "");
     }
 
     const itchBtn = document.getElementById("hero-itch-btn");
@@ -486,7 +526,7 @@
     if (footerCopy) {
       const year = new Date().getFullYear();
       const author = CONFIG.authorName || "Magic Taskbar Village";
-      footerCopy.textContent = `© ${year} ${author} · Windows Desktop Companion`;
+      footerCopy.textContent = `© ${year} ${author} · Windows & Linux Desktop Companion`;
     }
 
     const issuesLink = document.getElementById("footer-issues-link");

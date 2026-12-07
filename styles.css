@@ -357,6 +357,17 @@ body {
   border-color: var(--accent-cyan);
 }
 
+.btn-linux {
+  background: rgba(78, 242, 196, 0.14);
+  color: #cffef0;
+  border-color: rgba(78, 242, 196, 0.45);
+}
+
+.btn-linux:hover {
+  background: rgba(78, 242, 196, 0.25);
+  border-color: var(--accent-mint);
+}
+
 .btn-itch {
   background: rgba(250, 92, 92, 0.16);
   color: #ffd3d3;
