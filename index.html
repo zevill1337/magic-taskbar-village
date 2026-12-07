@@ -13,7 +13,7 @@
   <meta name="theme-color" content="#081022">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to content</a>
@@ -79,10 +79,10 @@
                   <span data-i18n="downloadBtn">Download for Windows</span>
                 </a>
 
-                <a id="download-linux-btn" class="btn btn-linux" href="#faq">
+                <button type="button" id="download-linux-btn" class="btn btn-linux">
                   <span aria-hidden="true">⬇</span>
                   <span data-i18n="downloadLinuxBtn">Download for Linux</span>
-                </a>
+                </button>
 
                 <a id="hero-itch-btn" class="btn btn-itch" href="#" target="_blank" rel="noopener noreferrer" hidden>
                   <span aria-hidden="true">🎮</span>
@@ -102,12 +102,8 @@
 
               <div class="download-meta">
                 <span id="version-meta">v1.1.0 · Windows &amp; Linux · ~38.0 MB</span>
-                <a id="download-linux-arm64-link" class="inline-link" href="#faq" data-i18n="linuxArm64Link">Linux ARM64</a>
                 <button type="button" id="open-smartscreen-btn" class="inline-link" data-i18n="smartScreenHintLink">
                   Windows SmartScreen?
-                </button>
-                <button type="button" id="open-linux-guide-btn" class="inline-link" data-i18n="linuxGuideLink">
-                  How to run on Linux
                 </button>
               </div>
             </div>
@@ -505,7 +501,53 @@
     </div>
   </dialog>
 
-  <script src="config.js?v=8"></script>
-  <script src="app.js?v=8"></script>
+  <!-- NATIVE MODAL DIALOG: Linux architecture picker (x64 vs ARM64) -->
+  <dialog id="linux-dialog" class="cozy-dialog" closedby="any" aria-labelledby="linux-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <h2 id="linux-dialog-title" data-i18n="linuxDialogTitle">Download for Linux</h2>
+        <form method="dialog">
+          <button type="submit" class="dialog-close" aria-label="Close" data-i18n-aria="closeDialog">✕</button>
+        </form>
+      </div>
+      <div class="dialog-body">
+        <p data-i18n="linuxDialogLead">Choose your Linux architecture (self-contained .tar.gz, no .NET install needed):</p>
+        <div class="linux-arch-grid">
+          <a id="linux-dl-x64" class="arch-card arch-card-primary" href="#" download autofocus>
+            <span class="arch-card-info">
+              <span class="arch-card-title">
+                <span data-i18n="linuxX64Title">Linux x64 (64-bit)</span>
+                <span class="arch-badge" data-i18n="linuxX64Badge">Most PCs</span>
+              </span>
+              <span class="arch-card-sub" data-i18n="linuxX64Desc">Intel / AMD desktops, laptops, Steam Deck</span>
+            </span>
+            <span class="arch-card-meta" id="linux-x64-size">⬇ ~38.9 MB</span>
+          </a>
+
+          <a id="linux-dl-arm64" class="arch-card" href="#" download>
+            <span class="arch-card-info">
+              <span class="arch-card-title" data-i18n="linuxArm64Title">Linux ARM64</span>
+              <span class="arch-card-sub" data-i18n="linuxArm64Desc">Raspberry Pi 4/5, ARM laptops (64-bit)</span>
+            </span>
+            <span class="arch-card-meta" id="linux-arm64-size">⬇ ~37.1 MB</span>
+          </a>
+        </div>
+
+        <pre class="linux-quick-cmd">tar -xzf MagicTaskbarVillage-Linux-x64.tar.gz
+cd MagicTaskbarVillage-Linux-x64 &amp;&amp; ./run.sh</pre>
+        <p class="linux-note" data-i18n="linuxDialogNote">
+          X11 supports snow on open windows and panel; Wayland runs via XWayland along the bottom edge. On vanilla GNOME, right-click the cabin directly if tray icons are hidden.
+        </p>
+      </div>
+      <div class="dialog-actions">
+        <form method="dialog">
+          <button type="submit" class="btn btn-secondary" data-i18n="closeDialog">Close</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="config.js?v=9"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>

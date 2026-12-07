@@ -29,12 +29,19 @@
       pillOffline: "Работает оффлайн",
       downloadBtn: "Скачать для Windows",
       downloadLinuxBtn: "Скачать для Linux",
-      linuxArm64Link: "Linux ARM64",
       openItch: "Открыть на itch.io",
       openTg: "Telegram-канал",
       openDonate: "Поддержать",
       smartScreenHintLink: "Windows SmartScreen?",
-      linuxGuideLink: "Как запустить на Linux",
+      linuxDialogTitle: "Скачать для Linux",
+      linuxDialogLead: "Выбери архитектуру процессора (автономный архив .tar.gz, .NET ставить не нужно):",
+      linuxX64Title: "Linux x64 (64-bit)",
+      linuxX64Badge: "Большинство ПК",
+      linuxX64Desc: "Обычные ПК и ноутбуки Intel / AMD, Steam Deck",
+      linuxArm64Title: "Linux ARM64",
+      linuxArm64Desc: "Raspberry Pi 4/5 и ARM-ноутбуки (64-bit)",
+      linuxDialogNote:
+        "На X11 снег ложится и на панель, и на открытые окна. На Wayland работает через XWayland вдоль нижней кромки. В чистом GNOME открыть меню можно правым кликом по домику.",
       coverAlt:
         "Magic Taskbar Village: пиксельный домик, ёлка, снеговик, кот и мужик с лопатой на заснеженной панели задач Windows",
       demoAria: "Интерактивная мини-сцена деревни на панели задач",
@@ -179,12 +186,19 @@
       pillOffline: "Works offline",
       downloadBtn: "Download for Windows",
       downloadLinuxBtn: "Download for Linux",
-      linuxArm64Link: "Linux ARM64",
       openItch: "Open on itch.io",
       openTg: "Telegram Channel",
       openDonate: "Support",
       smartScreenHintLink: "Windows SmartScreen?",
-      linuxGuideLink: "How to run on Linux",
+      linuxDialogTitle: "Download for Linux",
+      linuxDialogLead: "Choose your Linux architecture (self-contained .tar.gz, no .NET install needed):",
+      linuxX64Title: "Linux x64 (64-bit)",
+      linuxX64Badge: "Most PCs",
+      linuxX64Desc: "Intel / AMD desktops, laptops, Steam Deck",
+      linuxArm64Title: "Linux ARM64",
+      linuxArm64Desc: "Raspberry Pi 4/5, ARM laptops (64-bit)",
+      linuxDialogNote:
+        "X11 supports snow on open windows and panel; Wayland runs via XWayland along the bottom edge. On vanilla GNOME, right-click the cabin directly if tray icons are hidden.",
       coverAlt:
         "Magic Taskbar Village: pixel log cabin, pine tree, snowman, cat, and villager with a shovel on a snowy Windows taskbar",
       demoAria: "Interactive mini village preview on a Windows taskbar",
@@ -336,8 +350,14 @@
 
   const updateVersionMeta = () => {
     const el = document.getElementById("version-meta");
-    if (!el) return;
-    el.textContent = I18N[currentLang].versionMeta(liveVersion, CONFIG.fileSizeMB || "62.8", liveDownloads);
+    if (el) {
+      el.textContent = I18N[currentLang].versionMeta(liveVersion, CONFIG.fileSizeMB || "38.0", liveDownloads);
+    }
+    const unit = currentLang === "ru" ? "МБ" : "MB";
+    const x64SizeEl = document.getElementById("linux-x64-size");
+    if (x64SizeEl) x64SizeEl.textContent = `⬇ ~${CONFIG.linuxX64SizeMB || "38.9"} ${unit}`;
+    const arm64SizeEl = document.getElementById("linux-arm64-size");
+    if (arm64SizeEl) arm64SizeEl.textContent = `⬇ ~${CONFIG.linuxArm64SizeMB || "37.1"} ${unit}`;
   };
 
   const syncVideoLanguage = (lang) => {
@@ -447,14 +467,37 @@
     }
   };
 
+  const linuxDialog = document.getElementById("linux-dialog");
+
+  // Light-dismiss fallback for browsers without native dialog closedby="any" (e.g. Safari)
+  if (!("closedBy" in HTMLDialogElement.prototype)) {
+    const isOutsideDialog = (e, dlg) => {
+      const r = dlg.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    document.querySelectorAll('dialog[closedby="any"]').forEach((dlg) => {
+      let pressedOutside = false;
+      dlg.addEventListener("pointerdown", (e) => {
+        pressedOutside = isOutsideDialog(e, dlg);
+      });
+      dlg.addEventListener("pointerup", (e) => {
+        if (pressedOutside && isOutsideDialog(e, dlg)) dlg.close();
+      });
+    });
+  }
+
   document.getElementById("open-smartscreen-btn")?.addEventListener("click", () => {
     const dict = I18N[currentLang];
     openInfoModal(dict.smartScreenTitle, dict.smartScreenHtml);
   });
 
-  document.getElementById("open-linux-guide-btn")?.addEventListener("click", () => {
-    const dict = I18N[currentLang];
-    openInfoModal(dict.linuxGuideTitle, dict.linuxGuideHtml);
+  document.getElementById("download-linux-btn")?.addEventListener("click", () => {
+    if (!linuxDialog) return;
+    if (typeof linuxDialog.showModal === "function") {
+      linuxDialog.showModal();
+    } else {
+      linuxDialog.setAttribute("open", "");
+    }
   });
 
   const getAssetUrl = (assetName) => {
@@ -490,18 +533,25 @@
       }
     }
 
-    const linuxBtn = document.getElementById("download-linux-btn");
+    const linuxX64Link = document.getElementById("linux-dl-x64");
     const linuxUrl = getAssetUrl(CONFIG.linuxX64AssetName || "MagicTaskbarVillage-Linux-x64.tar.gz");
-    if (linuxBtn && linuxUrl) {
-      linuxBtn.href = linuxUrl;
-      linuxBtn.setAttribute("download", "");
+    if (linuxX64Link && linuxUrl) {
+      linuxX64Link.href = linuxUrl;
     }
 
-    const linuxArmLink = document.getElementById("download-linux-arm64-link");
+    const linuxArmLink = document.getElementById("linux-dl-arm64");
     const linuxArmUrl = getAssetUrl(CONFIG.linuxArm64AssetName || "MagicTaskbarVillage-Linux-arm64.tar.gz");
     if (linuxArmLink && linuxArmUrl) {
       linuxArmLink.href = linuxArmUrl;
-      linuxArmLink.setAttribute("download", "");
+    }
+
+    const x64SizeEl = document.getElementById("linux-x64-size");
+    if (x64SizeEl && CONFIG.linuxX64SizeMB) {
+      x64SizeEl.textContent = `⬇ ~${CONFIG.linuxX64SizeMB} MB`;
+    }
+    const arm64SizeEl = document.getElementById("linux-arm64-size");
+    if (arm64SizeEl && CONFIG.linuxArm64SizeMB) {
+      arm64SizeEl.textContent = `⬇ ~${CONFIG.linuxArm64SizeMB} MB`;
     }
 
     const itchBtn = document.getElementById("hero-itch-btn");

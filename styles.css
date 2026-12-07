@@ -1136,9 +1136,15 @@ dialog.cozy-dialog {
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
 }
 
+dialog.cozy-dialog:modal {
+  overscroll-behavior: contain;
+}
+
 dialog.cozy-dialog::backdrop {
   background: rgba(4, 9, 22, 0.74);
   backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
 }
 
 .dialog-inner {
@@ -1184,6 +1190,97 @@ dialog.cozy-dialog::backdrop {
   justify-content: flex-end;
   gap: 10px;
   margin-top: 20px;
+}
+
+.linux-arch-grid {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0 16px;
+}
+
+.arch-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 13px;
+  border: 1px solid var(--border-bright);
+  background: rgba(20, 38, 76, 0.72);
+  color: var(--text-main);
+  text-decoration: none;
+  transition: transform 0.14s ease, border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.arch-card:hover,
+.arch-card:focus-visible {
+  border-color: var(--accent-mint);
+  background: rgba(30, 56, 108, 0.92);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.arch-card-primary {
+  border-color: rgba(78, 242, 196, 0.5);
+  background: rgba(78, 242, 196, 0.11);
+}
+
+.arch-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.arch-card-title {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 0.98rem;
+  color: #ffffff;
+}
+
+.arch-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(78, 242, 196, 0.18);
+  border: 1px solid rgba(78, 242, 196, 0.45);
+  color: var(--accent-mint);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.arch-card-sub {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.arch-card-meta {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-mint);
+}
+
+.linux-quick-cmd {
+  margin: 0;
+  padding: 11px 14px;
+  border-radius: 10px;
+  background: rgba(7, 13, 28, 0.85);
+  border: 1px solid var(--border-soft);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: #cfe8ff;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.linux-note {
+  margin: 10px 0 0;
+  font-size: 0.85rem;
+  color: var(--text-dim);
 }
 
 [hidden] {
