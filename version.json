@@ -18,6 +18,16 @@
       "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-Linux-arm64.tar.gz",
       "sha256": "b7efc1e88d1661e3fe5fdeaf69058b22b93558900319b410e35c662c4ecb3c0c",
       "sizeBytes": 38925765
+    },
+    "osx-arm64": {
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-macOS-AppleSilicon.zip",
+      "sha256": "1a383b770bdbbd408672113ccffa52f8531a0206e0aa131f13d3a663c5ab6cf0",
+      "sizeBytes": 42793867
+    },
+    "osx-x64": {
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-macOS-Intel.zip",
+      "sha256": "e508e333cbdd0fcca3db4b8102dd9882ec9716acdc2e433fcde644bbf782124a",
+      "sizeBytes": 44418825
     }
   }
 }

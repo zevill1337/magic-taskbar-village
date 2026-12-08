@@ -22,6 +22,12 @@ window.SITE_CONFIG = {
   linuxArm64AssetName: "MagicTaskbarVillage-Linux-arm64.tar.gz",
   linuxArm64SizeMB: "37.1",
 
+  // macOS сборки (Apple Silicon и Intel) в GitHub Releases
+  macosArm64AssetName: "MagicTaskbarVillage-macOS-AppleSilicon.zip",
+  macosArm64SizeMB: "40.8",
+  macosX64AssetName: "MagicTaskbarVillage-macOS-Intel.zip",
+  macosX64SizeMB: "42.4",
+
   // Прямая альтернативная ссылка на скачивание (если захочешь указать зеркало вручную; иначе берётся из githubRepo)
   directDownloadUrl: "",
 

@@ -368,6 +368,17 @@ body {
   border-color: var(--accent-mint);
 }
 
+.btn-macos {
+  background: rgba(107, 229, 255, 0.14);
+  color: #dff7ff;
+  border-color: rgba(107, 229, 255, 0.45);
+}
+
+.btn-macos:hover {
+  background: rgba(107, 229, 255, 0.25);
+  border-color: var(--accent-cyan);
+}
+
 .btn-itch {
   background: rgba(250, 92, 92, 0.16);
   color: #ffd3d3;
@@ -1223,6 +1234,26 @@ dialog.cozy-dialog::backdrop {
 .arch-card-primary {
   border-color: rgba(78, 242, 196, 0.5);
   background: rgba(78, 242, 196, 0.11);
+}
+
+.arch-card-macos:hover,
+.arch-card-macos:focus-visible {
+  border-color: var(--accent-cyan);
+}
+
+.arch-card-macos-primary {
+  border-color: rgba(107, 229, 255, 0.52);
+  background: rgba(107, 229, 255, 0.11);
+}
+
+.arch-badge-macos {
+  background: rgba(107, 229, 255, 0.18);
+  border-color: rgba(107, 229, 255, 0.48);
+  color: var(--accent-cyan);
+}
+
+.arch-card-meta-macos {
+  color: var(--accent-cyan);
 }
 
 .arch-card-info {
