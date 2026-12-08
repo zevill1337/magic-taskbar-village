@@ -13,8 +13,14 @@ window.SITE_CONFIG = {
 
   // Имя архива в GitHub Releases и текущая версия (обновится автоматически с GitHub API, если указан githubRepo)
   releaseAssetName: "MagicTaskbarVillage-Windows-x64.zip",
-  fallbackVersion: "v1.1.0",
+  fallbackVersion: "v1.2.0",
   fileSizeMB: "38.0",
+
+  // macOS сборки (Apple Silicon и Intel) в GitHub Releases
+  macosArm64AssetName: "MagicTaskbarVillage-macOS-AppleSilicon.zip",
+  macosArm64SizeMB: "40.7",
+  macosX64AssetName: "MagicTaskbarVillage-macOS-Intel.zip",
+  macosX64SizeMB: "42.3",
 
   // Linux сборки (x64 и arm64) в GitHub Releases
   linuxX64AssetName: "MagicTaskbarVillage-Linux-x64.tar.gz",

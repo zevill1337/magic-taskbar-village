@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Magic Taskbar Village | Pixel winter village for Windows &amp; Linux</title>
-  <meta name="description" content="A small pixel winter village on your Windows and Linux desktop: snow on open windows, a snow-shoveling villager, and secret events to find.">
+  <title>Magic Taskbar Village | Pixel winter village for Windows, macOS &amp; Linux</title>
+  <meta name="description" content="A small pixel winter village on your Windows, macOS, and Linux desktop: snow on open windows, a snow-shoveling villager, and secret events to find.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Magic Taskbar Village">
-  <meta property="og:description" content="A small pixel winter village on your Windows and Linux desktop: snow on open windows, a snow-shoveling villager, and secret events to find.">
+  <meta property="og:description" content="A small pixel winter village on your Windows, macOS, and Linux desktop: snow on open windows, a snow-shoveling villager, and secret events to find.">
   <meta property="og:image" content="assets/img/banner.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#081022">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to content</a>
@@ -58,10 +58,10 @@
         <div class="container">
           <div class="hero-grid">
             <div class="hero-copy">
-              <span class="eyebrow" data-i18n="heroEyebrow">Desktop toy for Windows and Linux</span>
+              <span class="eyebrow" data-i18n="heroEyebrow">Desktop toy for Windows, macOS, and Linux</span>
               <h1>Magic Taskbar Village</h1>
               <p class="hero-subtitle" data-i18n="heroSubtitle">
-                A small pixel village that sits on your Windows or Linux taskbar and open windows.
+                A small pixel village that sits on your Windows, macOS, or Linux desktop and open windows.
                 Snow piles up while you work, a villager comes out to shovel it, and random winter visitors
                 show up now and then.
               </p>
@@ -78,6 +78,11 @@
                   <span aria-hidden="true">⬇</span>
                   <span data-i18n="downloadBtn">Download for Windows</span>
                 </a>
+
+                <button type="button" id="download-macos-btn" class="btn btn-macos">
+                  <span aria-hidden="true">⬇</span>
+                  <span data-i18n="downloadMacBtn">Download for macOS</span>
+                </button>
 
                 <button type="button" id="download-linux-btn" class="btn btn-linux">
                   <span aria-hidden="true">⬇</span>
@@ -101,7 +106,7 @@
               </div>
 
               <div class="download-meta">
-                <span id="version-meta">v1.1.0 · Windows &amp; Linux · ~38.0 MB</span>
+                <span id="version-meta">v1.2.0 · Windows, macOS &amp; Linux · ~38.0 MB</span>
                 <button type="button" id="open-smartscreen-btn" class="inline-link" data-i18n="smartScreenHintLink">
                   Windows SmartScreen?
                 </button>
@@ -246,7 +251,7 @@
           <div class="section-header">
             <h2 data-i18n="featuresTitle">What lives on your taskbar</h2>
             <p data-i18n="featuresLead">
-              The village floats over Windows and lets regular clicks pass right through, with a bunch of little details to stumble across.
+              The village floats over your desktop and lets regular clicks pass right through, with a bunch of little details to stumble across.
             </p>
           </div>
 
@@ -307,7 +312,7 @@
               </div>
               <h3 data-i18n="feat6Title">Portable and offline</h3>
               <p data-i18n="feat6Desc">
-                Unzip and run on Windows (single .exe) or Linux (./run.sh). No installer, no account, works offline with English and Russian built in.
+                Unzip and run on Windows (single .exe), macOS (.app bundle), or Linux (./run.sh). No installer, no account, works offline with English and Russian built in.
               </p>
             </article>
           </div>
@@ -366,10 +371,10 @@
             </article>
 
             <article class="control-card">
-              <span class="control-badge" data-i18n="ctrl6Badge">Right-click tray icon</span>
+              <span class="control-badge" data-i18n="ctrl6Badge">Tray / menu bar icon</span>
               <h3 data-i18n="ctrl6Title">Album and settings</h3>
               <p data-i18n="ctrl6Desc">
-                Right-click the icon near your Windows clock for the Event Album, language, sound, snowfall settings, and autostart.
+                Right-click the icon in your tray (or click it in the macOS menu bar) for the Event Album, world scale, language, sound, snowfall settings, and autostart.
               </p>
             </article>
           </div>
@@ -397,7 +402,7 @@
           <div class="section-header">
             <h2 data-i18n="faqTitle">Install and FAQ</h2>
             <p data-i18n="faqLead">
-              Unzip and run MagicTaskbarVillage.exe on Windows, or extract the tar.gz and launch ./run.sh on Linux.
+              Unzip and run MagicTaskbarVillage.exe on Windows, launch First_Launch_macOS.command on macOS, or extract the tar.gz and run ./run.sh on Linux.
             </p>
           </div>
 
@@ -427,7 +432,7 @@
               <summary data-i18n="faq3Q">Where are the Event Album and settings?</summary>
               <div class="faq-answer">
                 <p data-i18n="faq3A">
-                  Right-click the village icon in your Windows system tray near the clock to open the Event Album, switch language (EN/RU), change sound or snowfall settings, or turn on autostart.
+                  Open the village icon in your system tray (or the top menu bar on macOS) for the Event Album, world scale, language (EN/RU), sound, snowfall settings, and autostart.
                 </p>
               </div>
             </details>
@@ -436,7 +441,16 @@
               <summary data-i18n="faq4Q">What systems are supported?</summary>
               <div class="faq-answer">
                 <p data-i18n="faq4A">
-                  64-bit Windows 10/11 and 64-bit Linux (x64 and ARM64). All builds are self-contained, so you do not need to install .NET or any extra runtime.
+                  64-bit Windows 10/11, macOS (Apple Silicon and Intel), and 64-bit Linux (x64 and ARM64). All builds are self-contained, so you do not need to install .NET or any extra runtime.
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary data-i18n="faqMacQ">How do I open it on macOS for the first time?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faqMacA">
+                  Unzip the archive and double-click First_Launch_macOS.command (or run bash sign_macos.sh in Terminal). That removes macOS Gatekeeper quarantine and ad-hoc signs the app locally. If you want snow on open windows as well as the Dock, enable Magic Taskbar Village under System Settings &gt; Privacy &amp; Security &gt; Accessibility.
                 </p>
               </div>
             </details>
@@ -477,7 +491,7 @@
           <a id="footer-issues-link" class="footer-link" href="#" target="_blank" rel="noopener noreferrer" hidden data-i18n="footerIssues">
             Report a bug / Suggest an event
           </a>
-          <span id="footer-copy">© 2026 zevill1337 · Windows &amp; Linux Desktop Companion</span>
+          <span id="footer-copy">© 2026 zevill1337 · Windows, macOS &amp; Linux Desktop Companion</span>
         </div>
       </div>
     </footer>
@@ -496,6 +510,51 @@
       <div class="dialog-actions">
         <form method="dialog">
           <button type="submit" class="btn btn-secondary" data-i18n="dialogOk">Got it</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL DIALOG: macOS chip picker (Apple Silicon vs Intel) -->
+  <dialog id="macos-dialog" class="cozy-dialog" closedby="any" aria-labelledby="macos-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <h2 id="macos-dialog-title" data-i18n="macosDialogTitle">Download for macOS</h2>
+        <form method="dialog">
+          <button type="submit" class="dialog-close" aria-label="Close" data-i18n-aria="closeDialog">✕</button>
+        </form>
+      </div>
+      <div class="dialog-body">
+        <p data-i18n="macosDialogLead">Choose your Mac chip (self-contained .app bundle inside .zip, no .NET install needed):</p>
+        <div class="linux-arch-grid">
+          <a id="macos-dl-arm64" class="arch-card arch-card-primary" href="#" download autofocus>
+            <span class="arch-card-info">
+              <span class="arch-card-title">
+                <span data-i18n="macosArm64Title">macOS Apple Silicon</span>
+                <span class="arch-badge" data-i18n="macosArm64Badge">M1-M4</span>
+              </span>
+              <span class="arch-card-sub" data-i18n="macosArm64Desc">MacBook, iMac, and Mac mini from late 2020 or newer</span>
+            </span>
+            <span class="arch-card-meta" id="macos-arm64-size">⬇ ~40.7 MB</span>
+          </a>
+
+          <a id="macos-dl-x64" class="arch-card" href="#" download>
+            <span class="arch-card-info">
+              <span class="arch-card-title" data-i18n="macosX64Title">macOS Intel (x64)</span>
+              <span class="arch-card-sub" data-i18n="macosX64Desc">Older Intel-based Macs (64-bit)</span>
+            </span>
+            <span class="arch-card-meta" id="macos-x64-size">⬇ ~42.3 MB</span>
+          </a>
+        </div>
+
+        <pre class="linux-quick-cmd">bash sign_macos.sh</pre>
+        <p class="linux-note" data-i18n="macosDialogNote">
+          Unzip and double-click First_Launch_macOS.command (or run bash sign_macos.sh once in Terminal) to clear Gatekeeper quarantine and ad-hoc sign the app locally. Grant Accessibility permission for snow on open windows.
+        </p>
+      </div>
+      <div class="dialog-actions">
+        <form method="dialog">
+          <button type="submit" class="btn btn-secondary" data-i18n="closeDialog">Close</button>
         </form>
       </div>
     </div>
@@ -547,7 +606,7 @@ cd MagicTaskbarVillage-Linux-x64 &amp;&amp; ./run.sh</pre>
     </div>
   </dialog>
 
-  <script src="config.js?v=10"></script>
-  <script src="app.js?v=10"></script>
+  <script src="config.js?v=11"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>
