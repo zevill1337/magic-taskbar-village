@@ -25,7 +25,7 @@ I made this app through vibe-coding with Antigravity just for myself, with no re
 
 Snow falls onto your taskbar and open windows while a little villager comes out of his cabin to shovel it away. Every now and then something odd shows up, like penguins or a UFO, along with other events I would rather leave as surprises. Anything you see gets saved in the Event Album.
 
-All builds are self-contained and portable, with no installer, no account, and offline support. It pauses automatically during fullscreen games or videos, and both English and Russian are built in.
+All builds are self-contained and portable, with no installer, no account, and offline support. It pauses automatically during fullscreen games or videos, and both English and Russian are built in. An optional built-in update check reads one static `version.json` file on GitHub Pages with no telemetry, downloads only when you click Update, and can be switched off in the tray menu.
 
 ## Controls
 
