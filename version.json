@@ -1,23 +1,23 @@
 {
-  "version": "1.3.0",
-  "releaseUrl": "https://github.com/zevill1337/magic-taskbar-village/releases/tag/v1.3.0",
-  "notes_ru": "• Добавлен Деревенский почтальон, который приносит новости о свежих версиях прямо к домику (плюс новая карточка в Альбоме событий).\n• Портативное обновление в 1 клик без установщика, с проверкой SHA-256 и сохранением настроек и Альбома.\n• Текущая версия приложения теперь отображается в меню домика (ПКМ) и в трее.",
-  "notes_en": "• Added the Village Postman who delivers update news right to your cabin (plus a new Event Album card).\n• One-click portable self-updater with SHA-256 verification and no installer, preserving all settings and Album progress.\n• App version is now shown in the cabin right-click menu and system tray.",
+  "version": "1.3.1",
+  "releaseUrl": "https://github.com/zevill1337/magic-taskbar-village/releases/tag/v1.3.1",
+  "notes_ru": "• Исправлено зависание и закрытие приложения на Windows при открытии Альбома событий, настроек звука или окна обновлений из трея и меню домика.\n• Повышена стабильность системного трея на Windows при быстром клике и обновлении меню.",
+  "notes_en": "• Fixed a Windows freeze and crash when opening the Event Album, sound slider, or update window from the system tray or cabin menu.\n• Improved Windows tray icon stability on rapid clicks and menu refreshes.",
   "assets": {
     "win-x64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.0/MagicTaskbarVillage-Windows-x64.zip",
-      "sha256": "c59d60b42e6c036b5dda0750d837028455f6431d90d0ef38cc303ca02fe19e74",
-      "sizeBytes": 39919127
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.1/MagicTaskbarVillage-Windows-x64.zip",
+      "sha256": "7a6af8a9256913cbf9056cba49a04993e3422533a8fcd9086a1da9e4259b31db",
+      "sizeBytes": 39919260
     },
     "linux-x64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.0/MagicTaskbarVillage-Linux-x64.tar.gz",
-      "sha256": "a661eea454bebe1e1b5d93a7ed8041a1115894eb0e594050deaf8d6c2a3efc58",
-      "sizeBytes": 40814977
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.1/MagicTaskbarVillage-Linux-x64.tar.gz",
+      "sha256": "a3f782e37a0a87e4a66a9ea5faf0aff92f2ff03888f368607d3cf684159c8d5b",
+      "sizeBytes": 40815518
     },
     "linux-arm64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.0/MagicTaskbarVillage-Linux-arm64.tar.gz",
-      "sha256": "ed86d06dd03e95fa8faba7269057263912f5db2acd597a9508c5e4e95dc31939",
-      "sizeBytes": 38917556
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.1/MagicTaskbarVillage-Linux-arm64.tar.gz",
+      "sha256": "21324f9209dbf750b7ab2459ef6ad4db759ae1bd10c6cbd67b6a304c5d338a6f",
+      "sizeBytes": 38919921
     }
   }
 }
