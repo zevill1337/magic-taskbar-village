@@ -1,23 +1,23 @@
 {
-  "version": "1.3.2",
-  "releaseUrl": "https://github.com/zevill1337/magic-taskbar-village/releases/tag/v1.3.2",
-  "notes_ru": "• На Windows системный трей полностью переведён на нативное системное Win32-меню (без создания GPU-окна при правом клике — открывается мгновенно и не зависает на любых драйверах и оверлеях).\n• Добавлена автоматическая защита (Crash-Guard) и ручной «Режим совместимости графики (без GPU)» в трее для систем с проблемными драйверами или оверлеями.\n• Исправлено ложное срабатывание watchdog и Z-order при открытом меню трея.",
-  "notes_en": "• Replaced the Windows system tray popup with a pure native Win32 menu (zero GPU/ANGLE popup window on right-click — opens instantly without freezing on any driver or overlay).\n• Added automatic Crash-Guard fallback and a manual Graphics Compatibility Mode (No GPU) toggle in the tray for problematic GPU drivers or overlays.\n• Fixed watchdog stall and Z-order checks while a tray or context menu is open.",
+  "version": "1.3.3",
+  "releaseUrl": "https://github.com/zevill1337/magic-taskbar-village/releases/tag/v1.3.3",
+  "notes_ru": "• Исправлен вылет (0xE0464645) при открытии трея и Альбома событий на Windows 10.\n• Добавлен официальный Windows-манифест (Win10/11, PerMonitorV2), отключена ненужная подгрузка системного IME/CoreMessaging и включён безопасный режим графики по умолчанию на Windows 10 (на Windows 11 сохранён GPU-режим).\n• Защита Crash-Guard теперь покрывает меню трея, меню домика и все окна приложения.",
+  "notes_en": "• Fixed a Windows 10 crash (0xE0464645) when opening the system tray or Event Album.\n• Added a Windows 10/11 application manifest (PerMonitorV2), disabled unused IME/CoreMessaging injection, and enabled the safe Software + RedirectionSurface rendering mode by default on Windows 10 (Windows 11 stays on GPU mode).\n• Expanded Crash-Guard protection to the tray menu, cabin menu, and all secondary windows.",
   "assets": {
     "win-x64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.2/MagicTaskbarVillage-Windows-x64.zip",
-      "sha256": "de3d7702574d348452de690e54363d834688033d6e3bab74894e761a8bd76caa",
-      "sizeBytes": 39918901
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-Windows-x64.zip",
+      "sha256": "b99a2ab94e183dbd9b6aeab0f8961721d6fd700f859283ccf05dc6adfc5f0e6b",
+      "sizeBytes": 39920207
     },
     "linux-x64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.2/MagicTaskbarVillage-Linux-x64.tar.gz",
-      "sha256": "138a471455df62469c8ce2c69fd99b1b5578c3505cb575dea3dd319373fa9d99",
-      "sizeBytes": 40823037
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-Linux-x64.tar.gz",
+      "sha256": "5fb559307c5a5c6b58045f1e73aefb4af85823dfee6a12ec920411bef2605798",
+      "sizeBytes": 40823575
     },
     "linux-arm64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.2/MagicTaskbarVillage-Linux-arm64.tar.gz",
-      "sha256": "dd900ac554224183c8ce8387c0260c995cb262c3cb913d1df807c3de6f7aba40",
-      "sizeBytes": 38925539
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-Linux-arm64.tar.gz",
+      "sha256": "b7efc1e88d1661e3fe5fdeaf69058b22b93558900319b410e35c662c4ecb3c0c",
+      "sizeBytes": 38925765
     }
   }
 }
