@@ -357,17 +357,6 @@ body {
   border-color: var(--accent-cyan);
 }
 
-.btn-macos {
-  background: rgba(168, 130, 255, 0.16);
-  color: #e4d8ff;
-  border-color: rgba(168, 130, 255, 0.45);
-}
-
-.btn-macos:hover {
-  background: rgba(168, 130, 255, 0.28);
-  border-color: var(--accent-violet);
-}
-
 .btn-linux {
   background: rgba(78, 242, 196, 0.14);
   color: #cffef0;

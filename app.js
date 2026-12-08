@@ -9,7 +9,7 @@
      ======================================================================== */
   const I18N = {
     ru: {
-      pageTitle: "Magic Taskbar Village | Пиксельная деревня для Windows, macOS и Linux",
+      pageTitle: "Magic Taskbar Village | Пиксельная деревня для Windows и Linux",
       skipToContent: "Перейти к содержимому",
       navLabel: "Основная навигация",
       navTrailers: "Трейлеры",
@@ -20,29 +20,19 @@
       langSwitchLabel: "Выбор языка",
       snowPause: "Пауза снега",
       snowPlay: "Включить снег",
-      heroEyebrow: "Зимняя игрушка для Windows, macOS и Linux",
+      heroEyebrow: "Зимняя игрушка для Windows и Linux",
       heroSubtitle:
-        "Небольшая пиксельная деревня, которая живёт на рабочем столе и открытых окнах Windows, macOS и Linux. Пока ты работаешь, падает снег, мужик выходит чистить сугробы, а иногда заглядывают случайные гости.",
+        "Небольшая пиксельная деревня, которая живёт на панели задач и открытых окнах Windows и Linux. Пока ты работаешь, падает снег, мужик выходит чистить сугробы, а иногда заглядывают случайные гости.",
       pillFree: "Бесплатно",
       pillPortable: "Портативно, без установки",
       pillEvents: "Секретные события и Альбом",
       pillOffline: "Работает оффлайн",
       downloadBtn: "Скачать для Windows",
-      downloadMacBtn: "Скачать для macOS",
       downloadLinuxBtn: "Скачать для Linux",
       openItch: "Открыть на itch.io",
       openTg: "Telegram-канал",
       openDonate: "Поддержать",
       smartScreenHintLink: "Windows SmartScreen?",
-      macosDialogTitle: "Скачать для macOS",
-      macosDialogLead: "Выбери процессор Mac (автономное приложение .app внутри .zip, .NET ставить не нужно):",
-      macosArm64Title: "macOS Apple Silicon",
-      macosArm64Badge: "M1-M4",
-      macosArm64Desc: "MacBook, iMac и Mac mini конца 2020 года и новее",
-      macosX64Title: "macOS Intel (x64)",
-      macosX64Desc: "Более старые Mac на процессорах Intel (64-bit)",
-      macosDialogNote:
-        "Распакуй архив и один раз запусти First_Launch_macOS.command (или bash sign_macos.sh в Терминале), чтобы снять карантин Gatekeeper и локально подписать приложение. Для снега на крышах окон выдай разрешение в «Универсальный доступ».",
       linuxDialogTitle: "Скачать для Linux",
       linuxDialogLead: "Выбери архитектуру процессора (автономный архив .tar.gz, .NET ставить не нужно):",
       linuxX64Title: "Linux x64 (64-bit)",
@@ -92,7 +82,7 @@
         "Простые 8-битные звуки, настройка снега и автоматическая пауза в полноэкранных играх и видео. Всё управляется из меню в трее.",
       feat6Title: "Портативно и оффлайн",
       feat6Desc:
-        "Распакуй и запускай на Windows (один .exe), macOS (.app) или Linux (./run.sh). Установщик и аккаунт не нужны, работает оффлайн, внутри русский и английский языки.",
+        "Распакуй и запускай на Windows (один .exe) или Linux (./run.sh). Установщик и аккаунт не нужны, работает оффлайн, внутри русский и английский языки.",
       controlsTitle: "Основное управление",
       controlsLead:
         "С деревней можно играть прямо на рабочем столе, а заодно найти пару скрытых мелочей.",
@@ -116,15 +106,15 @@
       ctrl5Title: "Проверяй реакции",
       ctrl5Desc:
         "Питомцы и некоторые гости реагируют, если по ним кликнуть или попробовать перетащить.",
-      ctrl6Badge: "Иконка в трее / menu bar",
+      ctrl6Badge: "ПКМ по иконке в трее",
       ctrl6Title: "Альбом и настройки",
       ctrl6Desc:
-        "Нажми правой кнопкой по иконке в трее (или нажми по ней в верхней панели macOS), чтобы открыть Альбом событий, масштаб мира, язык, звук, снег или автозапуск.",
+        "Нажми правой кнопкой по иконке рядом с часами, чтобы открыть Альбом событий, масштаб мира, язык, звук, снег или автозапуск.",
       aboutTitle: "О проекте",
       aboutBody:
         "Я сделал это приложение вайбкодингом с помощью Antigravity просто для себя, без планов куда-то его выкладывать. Друзья и знакомые увидели его у меня на экране и попросили поделиться, поэтому я выложил его в общий доступ.",
       faqTitle: "Установка и FAQ",
-      faqLead: "На Windows распакуй архив и запусти MagicTaskbarVillage.exe, на macOS открой First_Launch_macOS.command, на Linux распакуй .tar.gz и запусти ./run.sh.",
+      faqLead: "На Windows распакуй архив и запусти MagicTaskbarVillage.exe, на Linux распакуй .tar.gz и запусти ./run.sh.",
       faq1Q: "Windows SmartScreen показал предупреждение. Это безопасно?",
       faq1A1:
         "Да. Windows показывает такое окно при первом запуске любых новых программ без платной цифровой подписи.",
@@ -135,13 +125,10 @@
         "Обычные клики проходят сквозь оверлей на рабочий стол, а в полноэкранных играх и видео приложение ставится на паузу.",
       faq3Q: "Где открыть Альбом событий и настройки?",
       faq3A:
-        "Открой иконку деревни в трее рядом с часами (или в верхней строке меню на macOS). Там находятся Альбом событий, масштаб мира, смена языка (RU/EN), звук, настройки снега и автозапуск.",
+        "Нажмите правой кнопкой мыши по иконке деревни в трее рядом с часами. Там открываются Альбом событий, масштаб мира, смена языка (RU/EN), звук, настройки снега и автозапуск.",
       faq4Q: "Какие системы поддерживаются?",
       faq4A:
-        "64-битные Windows 10/11, macOS (Apple Silicon и Intel) и Linux (x64 и ARM64). Все сборки полностью автономные, устанавливать .NET или дополнительные библиотеки не нужно.",
-      faqMacQ: "Как запустить приложение на macOS в первый раз?",
-      faqMacA:
-        "Распакуй архив и один раз запусти First_Launch_macOS.command (или выполни bash sign_macos.sh в Терминале). Скрипт снимет карантин Gatekeeper и локально подпишет бандл. Если нужен снег ещё и на крышах открытых окон, добавь Magic Taskbar Village в «Системные настройки > Конфиденциальность и безопасность > Универсальный доступ».",
+        "64-битные Windows 10/11 и Linux (x64 и ARM64). Все сборки полностью автономные, устанавливать .NET или дополнительные библиотеки не нужно.",
       faq5Q: "Как приложение работает на Linux (X11 и Wayland)?",
       faq5A:
         "Распакуй архив .tar.gz и запусти ./run.sh. На X11 снег ложится и на панель задач, и на открытые окна. На Wayland работает через XWayland (снег и все события внизу экрана, так как Wayland ограничивает чтение чужих окон). В чистом GNOME меню всегда можно открыть правым кликом по домику.",
@@ -162,8 +149,8 @@
         "<p>Когда в <code>config.js</code> указан GitHub-репозиторий, эта кнопка скачивает актуальную сборку из GitHub Releases.</p>",
       versionMeta: (ver, size, dl) =>
         dl != null
-          ? `${ver} · Windows, macOS и Linux · ~${size} МБ · ${dl.toLocaleString("ru-RU")} скачиваний`
-          : `${ver} · Windows, macOS и Linux · ~${size} МБ`,
+          ? `${ver} · Windows и Linux · ~${size} МБ · ${dl.toLocaleString("ru-RU")} скачиваний`
+          : `${ver} · Windows и Linux · ~${size} МБ`,
       quotesMan: [
         "Опять всё замело…",
         "Только почистил, и снова сугроб!",
@@ -179,7 +166,7 @@
       quotesUfo: ["Бззз-бип… 🛸", "Сканируем сугробы…"]
     },
     en: {
-      pageTitle: "Magic Taskbar Village | Pixel winter village for Windows, macOS & Linux",
+      pageTitle: "Magic Taskbar Village | Pixel winter village for Windows & Linux",
       skipToContent: "Skip to content",
       navLabel: "Main navigation",
       navTrailers: "Trailers",
@@ -190,29 +177,19 @@
       langSwitchLabel: "Language selector",
       snowPause: "Pause Snow",
       snowPlay: "Play Snow",
-      heroEyebrow: "Desktop toy for Windows, macOS, and Linux",
+      heroEyebrow: "Desktop toy for Windows and Linux",
       heroSubtitle:
-        "A small pixel village that sits on your Windows, macOS, or Linux desktop and open windows. Snow piles up while you work, a villager comes out to shovel it, and random winter visitors show up now and then.",
+        "A small pixel village that sits on your Windows or Linux taskbar and open windows. Snow piles up while you work, a villager comes out to shovel it, and random winter visitors show up now and then.",
       pillFree: "Free",
       pillPortable: "Portable, no installer",
       pillEvents: "Secret events and Album",
       pillOffline: "Works offline",
       downloadBtn: "Download for Windows",
-      downloadMacBtn: "Download for macOS",
       downloadLinuxBtn: "Download for Linux",
       openItch: "Open on itch.io",
       openTg: "Telegram Channel",
       openDonate: "Support",
       smartScreenHintLink: "Windows SmartScreen?",
-      macosDialogTitle: "Download for macOS",
-      macosDialogLead: "Choose your Mac chip (self-contained .app bundle inside .zip, no .NET install needed):",
-      macosArm64Title: "macOS Apple Silicon",
-      macosArm64Badge: "M1-M4",
-      macosArm64Desc: "MacBook, iMac, and Mac mini from late 2020 or newer",
-      macosX64Title: "macOS Intel (x64)",
-      macosX64Desc: "Older Intel-based Macs (64-bit)",
-      macosDialogNote:
-        "Unzip and double-click First_Launch_macOS.command (or run bash sign_macos.sh once in Terminal) to clear Gatekeeper quarantine and ad-hoc sign the app locally. Grant Accessibility permission for snow on open windows.",
       linuxDialogTitle: "Download for Linux",
       linuxDialogLead: "Choose your Linux architecture (self-contained .tar.gz, no .NET install needed):",
       linuxX64Title: "Linux x64 (64-bit)",
@@ -262,7 +239,7 @@
         "Simple 8-bit sounds, adjustable snowfall, and automatic pause during fullscreen games or videos. Everything lives in the system tray menu.",
       feat6Title: "Portable and offline",
       feat6Desc:
-        "Unzip and run on Windows (single .exe), macOS (.app bundle), or Linux (./run.sh). No installer, no account, works offline with English and Russian built in.",
+        "Unzip and run on Windows (single .exe) or Linux (./run.sh). No installer, no account, works offline with English and Russian built in.",
       controlsTitle: "Basic controls",
       controlsLead:
         "You can mess around with the village right on your desktop, and there are a few extra things to find on your own.",
@@ -286,15 +263,15 @@
       ctrl5Title: "Try clicking around",
       ctrl5Desc:
         "Companions and some of the visiting events react when you click or drag them.",
-      ctrl6Badge: "Tray / menu bar icon",
+      ctrl6Badge: "Right-click tray icon",
       ctrl6Title: "Album and settings",
       ctrl6Desc:
-        "Right-click the icon in your tray (or click it in the macOS menu bar) for the Event Album, world scale, language, sound, snowfall settings, and autostart.",
+        "Right-click the icon in your system tray near the clock for the Event Album, world scale, language, sound, snowfall settings, and autostart.",
       aboutTitle: "About this project",
       aboutBody:
         "I made this app through vibe-coding with Antigravity just for myself, with no real plans to release it. Friends and people around me saw it on my screen and asked for a copy, so I put it online for anyone who wants it.",
       faqTitle: "Install and FAQ",
-      faqLead: "Unzip and run MagicTaskbarVillage.exe on Windows, launch First_Launch_macOS.command on macOS, or extract the tar.gz and run ./run.sh on Linux.",
+      faqLead: "Unzip and run MagicTaskbarVillage.exe on Windows, or extract the tar.gz and launch ./run.sh on Linux.",
       faq1Q: "Windows SmartScreen showed a warning. Is it safe?",
       faq1A1:
         "Yes. Windows shows that warning on any new independent app that does not have a paid digital signature.",
@@ -305,13 +282,10 @@
         "Regular mouse clicks pass straight through to your desktop, and the app pauses when you open fullscreen games or videos.",
       faq3Q: "Where are the Event Album and settings?",
       faq3A:
-        "Open the village icon in your system tray (or the top menu bar on macOS) for the Event Album, world scale, language (EN/RU), sound, snowfall settings, and autostart.",
+        "Right-click the village icon in your system tray near the clock for the Event Album, world scale, language (EN/RU), sound, snowfall settings, and autostart.",
       faq4Q: "What systems are supported?",
       faq4A:
-        "64-bit Windows 10/11, macOS (Apple Silicon and Intel), and 64-bit Linux (x64 and ARM64). All builds are self-contained, so you do not need to install .NET or any extra runtime.",
-      faqMacQ: "How do I open it on macOS for the first time?",
-      faqMacA:
-        "Unzip the archive and double-click First_Launch_macOS.command (or run bash sign_macos.sh in Terminal). That removes macOS Gatekeeper quarantine and ad-hoc signs the app locally. If you want snow on open windows as well as the Dock, enable Magic Taskbar Village under System Settings > Privacy & Security > Accessibility.",
+        "64-bit Windows 10/11 and 64-bit Linux (x64 and ARM64). All builds are self-contained, so you do not need to install .NET or any extra runtime.",
       faq5Q: "How does it work on Linux (X11 vs Wayland)?",
       faq5A:
         "Extract the .tar.gz archive and run ./run.sh. On X11, snow settles on both the taskbar and open windows. On Wayland, it runs via XWayland with snow and all events along the bottom of the screen (Wayland restricts apps from reading other window positions). On GNOME, right-click the cabin directly if tray icons are hidden.",
@@ -332,8 +306,8 @@
         "<p>Once <code>githubRepo</code> is set in <code>config.js</code>, this button downloads the latest build from GitHub Releases.</p>",
       versionMeta: (ver, size, dl) =>
         dl != null
-          ? `${ver} · Windows, macOS & Linux · ~${size} MB · ${dl.toLocaleString("en-US")} downloads`
-          : `${ver} · Windows, macOS & Linux · ~${size} MB`,
+          ? `${ver} · Windows & Linux · ~${size} MB · ${dl.toLocaleString("en-US")} downloads`
+          : `${ver} · Windows & Linux · ~${size} MB`,
       quotesMan: [
         "Snowed in again…",
         "Just shoveled that drift!",
@@ -380,10 +354,6 @@
       el.textContent = I18N[currentLang].versionMeta(liveVersion, CONFIG.fileSizeMB || "38.0", liveDownloads);
     }
     const unit = currentLang === "ru" ? "МБ" : "MB";
-    const macArmSizeEl = document.getElementById("macos-arm64-size");
-    if (macArmSizeEl) macArmSizeEl.textContent = `⬇ ~${CONFIG.macosArm64SizeMB || "40.7"} ${unit}`;
-    const macX64SizeEl = document.getElementById("macos-x64-size");
-    if (macX64SizeEl) macX64SizeEl.textContent = `⬇ ~${CONFIG.macosX64SizeMB || "42.3"} ${unit}`;
     const x64SizeEl = document.getElementById("linux-x64-size");
     if (x64SizeEl) x64SizeEl.textContent = `⬇ ~${CONFIG.linuxX64SizeMB || "38.9"} ${unit}`;
     const arm64SizeEl = document.getElementById("linux-arm64-size");
@@ -497,7 +467,6 @@
     }
   };
 
-  const macosDialog = document.getElementById("macos-dialog");
   const linuxDialog = document.getElementById("linux-dialog");
 
   // Light-dismiss fallback for browsers without native dialog closedby="any" (e.g. Safari)
@@ -520,15 +489,6 @@
   document.getElementById("open-smartscreen-btn")?.addEventListener("click", () => {
     const dict = I18N[currentLang];
     openInfoModal(dict.smartScreenTitle, dict.smartScreenHtml);
-  });
-
-  document.getElementById("download-macos-btn")?.addEventListener("click", () => {
-    if (!macosDialog) return;
-    if (typeof macosDialog.showModal === "function") {
-      macosDialog.showModal();
-    } else {
-      macosDialog.setAttribute("open", "");
-    }
   });
 
   document.getElementById("download-linux-btn")?.addEventListener("click", () => {
@@ -571,18 +531,6 @@
           openInfoModal(dict.noReleaseTitle, dict.noReleaseHtml);
         });
       }
-    }
-
-    const macArmLink = document.getElementById("macos-dl-arm64");
-    const macArmUrl = getAssetUrl(CONFIG.macosArm64AssetName || "MagicTaskbarVillage-macOS-AppleSilicon.zip");
-    if (macArmLink && macArmUrl) {
-      macArmLink.href = macArmUrl;
-    }
-
-    const macX64Link = document.getElementById("macos-dl-x64");
-    const macX64Url = getAssetUrl(CONFIG.macosX64AssetName || "MagicTaskbarVillage-macOS-Intel.zip");
-    if (macX64Link && macX64Url) {
-      macX64Link.href = macX64Url;
     }
 
     const linuxX64Link = document.getElementById("linux-dl-x64");
@@ -628,7 +576,7 @@
     if (footerCopy) {
       const year = new Date().getFullYear();
       const author = CONFIG.authorName || "Magic Taskbar Village";
-      footerCopy.textContent = `© ${year} ${author} · Windows, macOS & Linux Desktop Companion`;
+      footerCopy.textContent = `© ${year} ${author} · Windows & Linux Desktop Companion`;
     }
 
     const issuesLink = document.getElementById("footer-issues-link");
