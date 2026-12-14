@@ -1,33 +1,33 @@
 {
-  "version": "1.3.3",
-  "releaseUrl": "https://github.com/zevill1337/magic-taskbar-village/releases/tag/v1.3.3",
-  "notes_ru": "• Исправлен вылет (0xE0464645) при открытии трея и Альбома событий на Windows 10.\n• Добавлен официальный Windows-манифест (Win10/11, PerMonitorV2), отключена ненужная подгрузка системного IME/CoreMessaging и включён безопасный режим графики по умолчанию на Windows 10 (на Windows 11 сохранён GPU-режим).\n• Защита Crash-Guard теперь покрывает меню трея, меню домика и все окна приложения.",
-  "notes_en": "• Fixed a Windows 10 crash (0xE0464645) when opening the system tray or Event Album.\n• Added a Windows 10/11 application manifest (PerMonitorV2), disabled unused IME/CoreMessaging injection, and enabled the safe Software + RedirectionSurface rendering mode by default on Windows 10 (Windows 11 stays on GPU mode).\n• Expanded Crash-Guard protection to the tray menu, cabin menu, and all secondary windows.",
+  "version": "1.4.0",
+  "releaseUrl": "https://github.com/zevill1337/magic-taskbar-village/releases/tag/v1.4.0",
+  "notes_ru": "• Новая мини-игра со снежками: когда хозяину домика становится скучно, он может бросить вызов вашему курсору. Уворачивайтесь от трех снежков и следите за его реакцией.\n• Реакция на музыку на компьютере: когда играет музыка, снеговики пускаются в пляс, а хозяин домика иногда откладывает лопату и присоединяется к танцу (с редким сюрпризом!).\n• В тишине снеговики по-прежнему устраивают тайные танцы, теперь под мягкую встроенную 8-bit мелодию.\n• Добавлены новые карточки в Альбом событий и переключатель реакции на музыку в меню настроек.\n• Улучшена плавность анимации деревни при открытии меню приложения и общая стабильность работы.",
+  "notes_en": "• New cursor snowball mini-game: when the villager gets bored, he may toss three snowballs toward your cursor. Dodge with your mouse and watch his reactions.\n• Music reaction: when music plays on your computer, snowmen start dancing openly, and the villager occasionally sets down his shovel to join in (with a rare surprise move!).\n• When things are quiet, snowmen still throw their secret dance parties, now with a soft built-in 8-bit melody.\n• Added new Event Album cards and a \"React to PC Music\" toggle in App Settings.\n• Smoother village animation while opening the app menu and general stability improvements.",
   "assets": {
     "win-x64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-Windows-x64.zip",
-      "sha256": "b99a2ab94e183dbd9b6aeab0f8961721d6fd700f859283ccf05dc6adfc5f0e6b",
-      "sizeBytes": 39920207
-    },
-    "linux-x64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-Linux-x64.tar.gz",
-      "sha256": "5fb559307c5a5c6b58045f1e73aefb4af85823dfee6a12ec920411bef2605798",
-      "sizeBytes": 40823575
-    },
-    "linux-arm64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-Linux-arm64.tar.gz",
-      "sha256": "b7efc1e88d1661e3fe5fdeaf69058b22b93558900319b410e35c662c4ecb3c0c",
-      "sizeBytes": 38925765
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.4.0/MagicTaskbarVillage-Windows-x64.zip",
+      "sha256": "ccb010efbb04c5f1aa0c26412a57630d21c61fdf1c1acb1a08b103b80239fccc",
+      "sizeBytes": 39940931
     },
     "osx-arm64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-macOS-AppleSilicon.zip",
-      "sha256": "1a383b770bdbbd408672113ccffa52f8531a0206e0aa131f13d3a663c5ab6cf0",
-      "sizeBytes": 42793867
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.4.0/MagicTaskbarVillage-macOS-AppleSilicon.zip",
+      "sha256": "39f1950916d3224340e6e37a1d90c6fc9f54e8f40d9e08c28ba03ff235e5619c",
+      "sizeBytes": 42779873
     },
     "osx-x64": {
-      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.3.3/MagicTaskbarVillage-macOS-Intel.zip",
-      "sha256": "e508e333cbdd0fcca3db4b8102dd9882ec9716acdc2e433fcde644bbf782124a",
-      "sizeBytes": 44418825
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.4.0/MagicTaskbarVillage-macOS-Intel.zip",
+      "sha256": "7e21b37613b4400bcd12688b31268cf1ff016d90d1c01a4e145bba5cc3ba4b4c",
+      "sizeBytes": 44414346
+    },
+    "linux-x64": {
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.4.0/MagicTaskbarVillage-Linux-x64.tar.gz",
+      "sha256": "49bf8629b92fb1e9cbac694ed545e0719e8ac60436cf7db3dfff62ad4856c3f2",
+      "sizeBytes": 40839434
+    },
+    "linux-arm64": {
+      "url": "https://github.com/zevill1337/magic-taskbar-village/releases/download/v1.4.0/MagicTaskbarVillage-Linux-arm64.tar.gz",
+      "sha256": "88614d4468dfa6d6dda40dfbff0d71cbb3d113aad76a7ecb75f49b0a2591931a",
+      "sizeBytes": 38947402
     }
   }
 }
